@@ -1,6 +1,52 @@
 {
   "versions": [
     {
+      "version": "1.3.3",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Corrigida a substituição do executável Postmation.exe em atualizações internas no Windows (agora renomeia o arquivo em uso para .old antes de gravar o novo, garantindo que melhorias do backend como o chat individual de redes sejam sempre aplicadas).",
+          "Ao navegar pelo carrossel em '3. Redes', a lista lateral agora faz scroll automático para focar a rede selecionada."
+        ],
+        "en": [
+          "Fixed replacing the running Postmation.exe during in-app updates on Windows (renames the locked binary to .old before moving the new one in, so backend updates like single-network AI chat always apply).",
+          "Navigating the '3. Networks' carousel now automatically scrolls the active network into view in the left sidebar."
+        ],
+        "es": [
+          "Se corrigió el reemplazo de Postmation.exe en ejecución durante las actualizaciones en Windows (renombra el archivo bloqueado a .old antes de colocar el nuevo, asegurando aplicar siempre el backend).",
+          "Al navegar por el carrusel en '3. Redes', la lista lateral ahora se desplaza automáticamente hasta la red seleccionada."
+        ],
+        "fr": [
+          "Correction du remplacement de Postmation.exe en cours d'exécution lors des mises à jour Windows (renomme le fichier verrouillé en .old avant de placer le nouveau).",
+          "La navigation dans le carrousel '3. Réseaux' fait désormais défiler automatiquement la barre latérale vers le réseau sélectionné."
+        ],
+        "de": [
+          "Austausch der laufenden Postmation.exe bei In-App-Updates unter Windows behoben (benennt die gesperrte Datei in .old um, bevor die neue eingesetzt wird).",
+          "Beim Blättern im Karussell '3. Netzwerke' scrollt die Seitenleiste jetzt automatisch zum aktiven Netzwerk."
+        ],
+        "it": [
+          "Risolta la sostituzione di Postmation.exe in esecuzione durante gli aggiornamenti su Windows (rinomina il file bloccato in .old prima di spostare il nuovo).",
+          "La navigazione nel carosello '3. Reti' ora scorre automaticamente la barra laterale sulla rete selezionata."
+        ],
+        "ja": [
+          "Windowsのアプリ内アップデート時に実行中のPostmation.exeを置き換えられない問題を修正（使用中ファイルを.oldにリネームしてから新ファイルを配置）。",
+          "「3. ネットワーク」のカルーセル移動時に、左リストが選択中のネットワークへ自動スクロールします。"
+        ],
+        "ko": [
+          "Windows 앱 내 업데이트 시 실행 중인 Postmation.exe 교체 실패 문제를 수정했습니다(잠긴 파일을 .old로 이름 변경 후 새 파일 배치).",
+          "'3. 네트워크' 캐러셀을 이동하면 왼쪽 목록이 선택된 네트워크로 자동 스크롤됩니다."
+        ],
+        "ru": [
+          "Исправлена замена запущенного Postmation.exe при обновлении в Windows (переименовывает занятый файл в .old перед установкой нового).",
+          "При переключении карусели в '3. Сети' боковой список автоматически прокручивается к выбранной сети."
+        ],
+        "zh-CN": [
+          "修复 Windows 应用内更新无法替换运行中 Postmation.exe 的问题（先将占用文件重命名为 .old，再放入新文件）。",
+          "在「3. 平台」轮播切换时，左侧列表会自动滚动聚焦到当前选中的平台。"
+        ]
+      }
+    },
+    {
       "version": "1.3.2",
       "date": "2026-12-20",
       "highlights": {

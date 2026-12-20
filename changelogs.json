@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "1.2.5",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Configurações reorganizadas em 3 abas mais limpas: '1. Geral', '2. IA' e nova aba '3. Sistema'.",
+          "Na aba '3. Sistema' ficam Tentativas automáticas no agendamento, Local de Salvamento e Versão e Atualizações.",
+          "Texto do tempo limite de agendamento mais claro explicando que o app continua tentando em caso de erro até o limite."
+        ],
+        "en": [
+          "Settings reorganized into 3 cleaner tabs: '1. General', '2. AI', and new '3. System' tab.",
+          "The '3. System' tab groups scheduled auto-retries, Storage Location, and Version & Updates.",
+          "Clearer description for the scheduled retry time limit explaining automatic retries on failure."
+        ],
+        "es": [
+          "Configuración reorganizada en 3 pestañas más limpias: '1. General', '2. IA' y la nueva '3. Sistema'.",
+          "La pestaña '3. Sistema' agrupa reintentos automáticos, Ubicación de Guardado y Versión y Actualizaciones.",
+          "Texto más claro explicando que el programa reintenta automáticamente ante errores hasta el límite de tiempo."
+        ],
+        "fr": [
+          "Paramètres réorganisés en 3 onglets plus clairs : '1. Général', '2. IA' et le nouvel onglet '3. Système'.",
+          "L'onglet '3. Système' regroupe les nouvelles tentatives automatiques, le Dossier de sauvegarde et les Mises à jour.",
+          "Description plus claire du délai de nouvelle tentative automatique en cas d'erreur."
+        ],
+        "de": [
+          "Einstellungen in 3 übersichtliche Tabs gegliedert: '1. Allgemein', '2. KI' und neuer Tab '3. System'.",
+          "Der Tab '3. System' enthält automatische Wiederholungen, Speicherort sowie Version & Updates.",
+          "Klarerer Text zum Zeitlimit für automatische Wiederholungsversuche bei Fehlern."
+        ],
+        "it": [
+          "Impostazioni riorganizzate in 3 schede più pulite: '1. Generale', '2. IA' e la nuova '3. Sistema'.",
+          "La scheda '3. Sistema' raggruppa nuovi tentativi automatici, Percorso di salvataggio e Aggiornamenti.",
+          "Testo più chiaro sul limite di tempo per i nuovi tentativi automatici in caso di errore."
+        ],
+        "ja": [
+          "設定画面を「1. 一般」「2. AI」「3. システム」の3つのタブに整理しました。",
+          "「3. システム」タブに予約投稿の自動再試行、保存先、バージョンとアップデートをまとめました。",
+          "エラー時の自動再試行の制限時間であることが分かりやすい説明文に改善しました。"
+        ],
+        "ko": [
+          "설정을 '1. 일반', '2. AI', 새 '3. 시스템' 탭의 3개로 깔끔하게 정리했습니다.",
+          "'3. 시스템' 탭에 예약 자동 재시도, 저장 위치, 버전 및 업데이트를 모았습니다.",
+          "오류 시 제한 시간까지 자동 재시도한다는 설명을 더 이해하기 쉽게 개선했습니다."
+        ],
+        "ru": [
+          "Настройки разделены на 3 удобные вкладки: '1. Общие', '2. ИИ' и новая вкладка '3. Система'.",
+          "Во вкладке '3. Система' собраны автоповторы расписания, папка сохранения и обновления.",
+          "Уточнено описание лимита времени для автоматических повторов при ошибках."
+        ],
+        "zh-CN": [
+          "设置界面整理为 3 个更清晰的标签页：“1. 常规”、“2. AI”及新增“3. 系统”。",
+          "“3. 系统”标签页集中了定时自动重试、保存位置以及版本与更新。",
+          "优化了定时重试时间限制的说明文字，更清晰易懂。"
+        ]
+      }
+    },
+    {
       "version": "1.2.4",
       "date": "2026-12-20",
       "highlights": {

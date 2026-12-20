@@ -1,6 +1,42 @@
 {
   "versions": [
     {
+      "version": "1.3.7",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Na Agenda, clicar em uma rede agendada agora abre um menu para escolher entre Publicar Agora ou Parar agendamento (em vez de cancelar imediatamente)."
+        ],
+        "en": [
+          "In the Schedule, clicking a scheduled network pill now opens a choice menu to Publish Now or Stop schedule (instead of cancelling immediately)."
+        ],
+        "es": [
+          "En la Agenda, hacer clic en una red programada ahora abre un menú para elegir entre Publicar Ahora o Detener programación (en lugar de cancelar al instante)."
+        ],
+        "fr": [
+          "Dans l'Agenda, cliquer sur un réseau programmé ouvre désormais un choix entre Publier maintenant ou Arrêter la programmation (au lieu d'annuler directement)."
+        ],
+        "de": [
+          "Im Zeitplan öffnet ein Klick auf ein geplantes Netzwerk jetzt ein Menü: Jetzt veröffentlichen oder Planung stoppen (statt sofort abzubrechen)."
+        ],
+        "it": [
+          "In Agenda, cliccare su una rete programmata ora apre una scelta tra Pubblica Ora o Ferma programmazione (invece di annullare subito)."
+        ],
+        "ja": [
+          "スケジュール画面で予約済みネットワークをクリックした際、即キャンセルせず「今すぐ投稿」か「予約を停止」を選べるようにしました。"
+        ],
+        "ko": [
+          "일정에서 예약된 네트워크를 클릭하면 즉시 취소 대신 '지금 게시' 또는 '예약 중지'를 선택할 수 있도록 개선했습니다."
+        ],
+        "ru": [
+          "В Расписании клик по запланированной сети теперь открывает выбор: Опубликовать сейчас или Остановить расписание (вместо мгновенной отмены)."
+        ],
+        "zh-CN": [
+          "在日程中点击已安排的平台图标，现在会弹出菜单选择“立即发布”或“停止定时”（不再直接取消）。"
+        ]
+      }
+    },
+    {
       "version": "1.3.6",
       "date": "2026-12-20",
       "highlights": {

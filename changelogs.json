@@ -1,6 +1,52 @@
 {
   "versions": [
     {
+      "version": "1.3.4",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "O atualizador interno agora remove automaticamente bundles antigos de frontend/dist após aplicar uma atualização.",
+          "Adicionada limpeza automática na inicialização para apagar arquivos temporários *.old residuais e evitar aumento da pasta de instalação."
+        ],
+        "en": [
+          "In-app updater now automatically removes obsolete frontend/dist bundles from previous versions after applying an update.",
+          "Added startup cleanup to immediately remove any leftover *.old temporary files so the install folder never bloats."
+        ],
+        "es": [
+          "El actualizador interno ahora elimina automáticamente los bundles obsoletos de frontend/dist tras aplicar una actualización.",
+          "Se añadió limpieza automática al iniciar para borrar archivos temporales *.old y evitar que la carpeta de instalación crezca."
+        ],
+        "fr": [
+          "Le module de mise à jour supprime désormais automatiquement les anciens bundles frontend/dist après une mise à jour.",
+          "Ajout d'un nettoyage au démarrage pour supprimer immédiatement les fichiers temporaires *.old."
+        ],
+        "de": [
+          "Der In-App-Updater entfernt jetzt nach jedem Update automatisch veraltete frontend/dist-Bundles.",
+          "Automatische Bereinigung beim Start hinzugefügt, um temporäre *.old-Dateien sofort zu entfernen."
+        ],
+        "it": [
+          "L'aggiornamento interno ora rimuove automaticamente i vecchi bundle frontend/dist dopo aver applicato un aggiornamento.",
+          "Aggiunta pulizia all'avvio per eliminare subito eventuali file temporanei *.old."
+        ],
+        "ja": [
+          "アプリ内アップデート適用後に古いfrontend/distバンドルを自動削除するようになりました。",
+          "起動時に残った一時*.oldファイルを自動削除し、インストールフォルダの肥大化を防ぎます。"
+        ],
+        "ko": [
+          "앱 내 업데이트 적용 후 이전 버전의 오래된 frontend/dist 번들을 자동으로 제거합니다.",
+          "시작 시 남은 임시 *.old 파일을 자동으로 정리해 설치 폴더 용량이 늘어나지 않게 합니다."
+        ],
+        "ru": [
+          "Встроенное обновление теперь автоматически удаляет устаревшие бандлы frontend/dist после установки.",
+          "Добавлена автоочистка при запуске для удаления временных файлов *.old."
+        ],
+        "zh-CN": [
+          "应用内更新后现在会自动删除旧版本遗留的 frontend/dist 资源文件。",
+          "新增启动时自动清理残留 *.old 临时文件，防止安装目录体积不断增大。"
+        ]
+      }
+    },
+    {
       "version": "1.3.3",
       "date": "2026-12-20",
       "highlights": {

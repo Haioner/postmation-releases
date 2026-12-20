@@ -1,6 +1,42 @@
 {
   "versions": [
     {
+      "version": "1.3.2",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Botão 'Adaptar esta rede com IA' agora abre um novo chat salvo com o resultado gerado, permitindo pedir ajustes que atualizam o card da rede ao vivo ('Adaptar Tudo com IA' continua sem abrir chat)."
+        ],
+        "en": [
+          "'Adapt this network with AI' now opens a fresh saved chat containing the generated adaptation so you can request live tweaks ('Adapt All with AI' stays without chat)."
+        ],
+        "es": [
+          "'Adaptar esta red con IA' ahora abre un chat nuevo y guardado con el resultado generado para pedir ajustes en vivo ('Adaptar Todo con IA' sigue sin abrir chat)."
+        ],
+        "fr": [
+          "'Adapter ce réseau avec l'IA' ouvre désormais un nouveau chat enregistré avec le résultat généré pour demander des ajustements en direct ('Tout adapter avec l'IA' reste sans chat)."
+        ],
+        "de": [
+          "'Dieses Netzwerk mit KI anpassen' öffnet jetzt einen neuen gespeicherten Chat mit dem Ergebnis für Live-Anpassungen ('Alles mit KI anpassen' bleibt ohne Chat)."
+        ],
+        "it": [
+          "'Adatta questa rete con IA' ora apre una nuova chat salvata con il risultato generato per chiedere modifiche in tempo reale ('Adatta tutto con IA' resta senza chat)."
+        ],
+        "ja": [
+          "「このネットワークをAIで適応」で生成結果を保存した新しいチャットが開き、そのまま調整を依頼できます（「すべてAIで適応」はチャットを開きません）。"
+        ],
+        "ko": [
+          "'이 네트워크 AI로 최적화'를 누르면 생성된 결과가 저장된 새 채팅이 열려 실시간으로 수정을 요청할 수 있습니다('전체 AI 최적화'는 채팅을 열지 않습니다)."
+        ],
+        "ru": [
+          "'Адаптировать эту сеть с ИИ' теперь открывает новый сохранённый чат с результатом для правок в реальном времени ('Адаптировать всё с ИИ' остаётся без чата)."
+        ],
+        "zh-CN": [
+          "点击“用 AI 适配此平台”现在会打开保存了生成结果的新对话，可实时继续提出修改（“全部用 AI 适配”仍不打开对话）。"
+        ]
+      }
+    },
+    {
       "version": "1.3.1",
       "date": "2026-12-20",
       "highlights": {

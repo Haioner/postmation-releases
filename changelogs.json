@@ -1,6 +1,42 @@
 {
   "versions": [
     {
+      "version": "1.3.6",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Corrigido bug no TikTok Studio que publicava vídeos sem descrição/hashtags: agora verifica se a legenda ficou no editor Draft.js após preencher e reconfirma após o upload do vídeo concluir antes de clicar em Publicar."
+        ],
+        "en": [
+          "Fixed TikTok Studio publishing videos without description/hashtags by verifying the Draft.js caption after filling and re-verifying after video upload completes before clicking Publish."
+        ],
+        "es": [
+          "Se corrigió el error en TikTok Studio que publicaba videos sin descripción/hashtags: ahora verifica el texto tras rellenar y vuelve a comprobarlo cuando termina la subida antes de publicar."
+        ],
+        "fr": [
+          "Correction du bug TikTok Studio publiant des vidéos sans description/hashtags : vérification du texte Draft.js après saisie et recontrôle après la fin de l'upload avant de publier."
+        ],
+        "de": [
+          "TikTok-Studio-Fehler behoben, bei dem Videos ohne Beschreibung/Hashtags gepostet wurden: Text wird nach dem Einfügen und nach Abschluss des Video-Uploads vor dem Veröffentlichen erneut geprüft."
+        ],
+        "it": [
+          "Risolto il bug di TikTok Studio che pubblicava video senza descrizione/hashtag: verifica la didascalia dopo la compilazione e ricontrolla al termine del caricamento prima di pubblicare."
+        ],
+        "ja": [
+          "TikTok Studioで説明文・ハッシュタグなしで投稿される不具合を修正（入力後および動画アップロード完了後に本文を再確認し、空のまま投稿されるのを防止）。"
+        ],
+        "ko": [
+          "TikTok Studio에서 설명/해시태그 없이 영상만 게시되던 문제를 수정했습니다(입력 후 및 업로드 완료 후 게시 전 캡션을 다시 검증)."
+        ],
+        "ru": [
+          "Исправлен баг в TikTok Studio с публикацией видео без описания/хэштегов: подпись проверяется после ввода и повторно после завершения загрузки перед публикацией."
+        ],
+        "zh-CN": [
+          "修复 TikTok Studio 发布视频时丢失描述和标签的问题：填写后以及视频上传完成后均会再次校验文案，避免空文案直接发布。"
+        ]
+      }
+    },
+    {
       "version": "1.3.5",
       "date": "2026-12-20",
       "highlights": {

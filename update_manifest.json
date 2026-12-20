@@ -1,12 +1,12 @@
 {
-  "app": "1.3.6",
+  "app": "1.3.7",
   "notes": "",
   "files": [
     {
       "path": "Postmation.exe",
-      "sha256": "72ba0b7048039aadb1ca2eae75cb1e6f18bdd58fba24b7119d33cef9b812efb1",
+      "sha256": "cf0496d0fb32b62bea1d745e10835cc084a2e25aa1b9199609a828094fe6549b",
       "size": 11102372,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/Postmation.exe"
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/Postmation.exe"
     },
     {
       "path": "runtime/api-ms-win-core-console-l1-1-0.dll",
@@ -256,9 +256,9 @@
     },
     {
       "path": "runtime/base_library.zip",
-      "sha256": "3f7e93954c8822822ca8a72ba5c53a9f81b76a2524a85387397d78482052b593",
+      "sha256": "41ed40d9be99b34ee3762614e4956f55b746c44d9749a053328cb5f93489dd66",
       "size": 1392211,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_base_library.zip"
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_base_library.zip"
     },
     {
       "path": "runtime/Icon.ico",
@@ -352,9 +352,9 @@
     },
     {
       "path": "runtime/VERSION",
-      "sha256": "73504b8c0c127709fb73500ea4907583eda6612f13600980eec6664825b135fb",
+      "sha256": "eea4767ede641471aa32093fc66ab3e59c6584bfbb6fee75d20011c04b7d3884",
       "size": 7,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_VERSION"
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_VERSION"
     },
     {
       "path": "runtime/_asyncio.pyd",
@@ -1677,9 +1677,9 @@
     },
     {
       "path": "runtime/frontend/dist/changelogs.json",
-      "sha256": "2a2d293f25792e62a62360a4b530c72eb5d1e89e70809adbf5d0b80c2bbbfbba",
-      "size": 88650,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_changelogs.json"
+      "sha256": "4722020bf547a7c3b3cf6c009b3242a9b2c815b0ff87e7a1a255e62ff46ce215",
+      "size": 90785,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_changelogs.json"
     },
     {
       "path": "runtime/frontend/dist/favicon.ico",
@@ -1695,147 +1695,147 @@
     },
     {
       "path": "runtime/frontend/dist/index.html",
-      "sha256": "4d3f4aba38736087b917e808cc9bfc8f91aada9e4ccb6b77b5376e11e0791903",
+      "sha256": "c34e4c67927ced0d8f7f8eea6bb4a1474cbeb1cf03d4ed420fe6fcfd85c05e44",
       "size": 1752,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.5/runtime_frontend_dist_index.html"
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_index.html"
     },
     {
-      "path": "runtime/frontend/dist/assets/AccountsView-CDoq2Oke.js",
-      "sha256": "23acd40c4d5a5c635878cfaccc4892704406ff30296e5ec266add0965a9b00d6",
-      "size": 83109,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_AccountsView-CDoq2Oke.js"
+      "path": "runtime/frontend/dist/assets/AccountsView-CV_lqsYn.js",
+      "sha256": "87c6005e5e788af6b3a1a4a3ae231aaeda3e485ff1883ea388ce8cbd0ee60540",
+      "size": 82808,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_AccountsView-CV_lqsYn.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/AIStreamModal-BS2FKf_Q.js",
-      "sha256": "36a262d4ae36f450a769aa5ae6906d9f60447dd77697b3127df571bfe07a1ad2",
-      "size": 17280,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_AIStreamModal-BS2FKf_Q.js"
+      "path": "runtime/frontend/dist/assets/AIStreamModal-CB5-2rUX.js",
+      "sha256": "d2eb18f604fa56dc06db67bad495acf3c64cb5cd4ea87d99e93f0da63c2d20e1",
+      "size": 16933,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_AIStreamModal-CB5-2rUX.js"
     },
     {
       "path": "runtime/frontend/dist/assets/AnimatedModalShell-CnWYO18i.js",
-      "sha256": "27a3e4a685a214dd85f0e4803a0fdbc32a70bc9e9c805d1c3ce7be52b37d9093",
-      "size": 2873,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_AnimatedModalShell-CnWYO18i.js"
+      "sha256": "7fbee1fe6a12f922b8bdac49778e919faefa2c27659eeb1acf49d76954243443",
+      "size": 2964,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_AnimatedModalShell-CnWYO18i.js"
     },
     {
       "path": "runtime/frontend/dist/assets/backdropGuard-mBfj_Ay1.js",
-      "sha256": "7cc43ec5edb135016eb083b2db86b0a2cb0526e18588ba30968b08b8419d2ba2",
-      "size": 3310,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_backdropGuard-mBfj_Ay1.js"
+      "sha256": "9c0b6e588292711244bf07ac5f31244070b66f22f6bcc3257b6e75ad642c76c6",
+      "size": 3444,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_backdropGuard-mBfj_Ay1.js"
     },
     {
       "path": "runtime/frontend/dist/assets/colorUtils-CTZiDhqg.js",
-      "sha256": "dfc26c077566f9f5c9f896cd7c4020a1f15a82987954046a2eb858de839a26ab",
-      "size": 3688,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_colorUtils-CTZiDhqg.js"
+      "sha256": "e5752a9e09774fefa930c3af4f9439ba227665d96a98178a182af9200d32a9a7",
+      "size": 3610,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_colorUtils-CTZiDhqg.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/ComposerView-DgwOORRE.js",
-      "sha256": "1432c5e87e834215287966c1b25ba175c6f1448805b8eefcf202016d4de54901",
-      "size": 398103,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_ComposerView-DgwOORRE.js"
+      "path": "runtime/frontend/dist/assets/ComposerView-CHpdUF0a.js",
+      "sha256": "39101841da57faf31fd7e9c951322add44409246a4a5a3dbbb7654d6df6be093",
+      "size": 399806,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_ComposerView-CHpdUF0a.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/de-BH2hHhS2.js",
-      "sha256": "a3e26e967e242a532aa9a8ede2d4d576ff4310f0aeb58235fd2a71b0d93fa3d5",
-      "size": 117043,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_de-BH2hHhS2.js"
+      "path": "runtime/frontend/dist/assets/de-CbUBN7IO.js",
+      "sha256": "6adbc334563f9c0cc3a20c17c782b2ca97cfd7283200100555b12469cf39ab4e",
+      "size": 117711,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_de-CbUBN7IO.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/EmailView-BMVpTiPz.js",
-      "sha256": "cc193ba5859ff6c8de765a5179ce32fb3f8a5619c1fad04031f3f32b69d5b28e",
-      "size": 362432,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_EmailView-BMVpTiPz.js"
+      "path": "runtime/frontend/dist/assets/EmailView-CpOhcx_C.js",
+      "sha256": "9732fdda60e5a43fc38ab7c4923a556c412da55ace483bd04d0806c152ab2e60",
+      "size": 361285,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_EmailView-CpOhcx_C.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/en-WvklLXJl.js",
-      "sha256": "5a6b1fb52dcb363abcee1b532b587cf57023dbbfbe7a7366e16db955285cc2cf",
-      "size": 107002,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_en-WvklLXJl.js"
+      "path": "runtime/frontend/dist/assets/en-SfswMpNC.js",
+      "sha256": "8adda7ae3ace52095597ee86646cb6043f3297c70ac3fc5642f1960a04e133c2",
+      "size": 107441,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_en-SfswMpNC.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/es-Djk8MGEL.js",
-      "sha256": "cea32a06445e98b608fa0815d71c28ef416962b72d715b4a7f600ee288804059",
-      "size": 114623,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_es-Djk8MGEL.js"
+      "path": "runtime/frontend/dist/assets/es-BqBLTBOy.js",
+      "sha256": "ee2ce1d1052c8224e2048337f6e3310c2a381bfedcb9e7a6b590d03bc1b0e70f",
+      "size": 115582,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_es-BqBLTBOy.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/fr-BbMFWtdO.js",
-      "sha256": "5a0a0f8ac5999c125bb684c136d16d9287409e6ae847b40f30e9b55d27958945",
-      "size": 119226,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_fr-BbMFWtdO.js"
+      "path": "runtime/frontend/dist/assets/fr-D9kYdFib.js",
+      "sha256": "720129bd4192d37f10a355e6ec9253ddff44cf8b54f5beecc51ab12525a77e68",
+      "size": 120083,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_fr-D9kYdFib.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/index-Ce4lbwuW.js",
-      "sha256": "e61d9f479abfa0441e79b9f7361d322ef8b4106905d11127faa0812e25bbbb57",
-      "size": 1305493,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_index-Ce4lbwuW.js"
+      "path": "runtime/frontend/dist/assets/index-D6LZdVa-.js",
+      "sha256": "10caf0e302c0fe97b5859f6baed77a732f2c8fdd4deb0e480ad417cc1ef8175f",
+      "size": 1313789,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_index-D6LZdVa-.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/index-Ht_xBulz.css",
-      "sha256": "59a157f0b023696de71ca113cfeb80563dd8d3f67bbe768d48b964d182000e31",
-      "size": 143461,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.5/runtime_frontend_dist_assets_index-Ht_xBulz.css"
+      "path": "runtime/frontend/dist/assets/index-D9d8ccCd.css",
+      "sha256": "d9f503b2109b1632111af5382405d959974c1de394c6a1b9ae55a67a263b7d28",
+      "size": 144070,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_index-D9d8ccCd.css"
     },
     {
-      "path": "runtime/frontend/dist/assets/it-B5SprjqG.js",
-      "sha256": "bec795134db562b08f971c2d2b7e29cad5a3ed7efaa6cfdadaca018526b36bed",
-      "size": 113733,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_it-B5SprjqG.js"
+      "path": "runtime/frontend/dist/assets/it-C6GYVvWN.js",
+      "sha256": "9ef89cdc2abbecbd6e3d12741dacefb118fcec29b7db4891d7f393792e5fadcd",
+      "size": 114258,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_it-C6GYVvWN.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/ja-Dfz1XQDf.js",
-      "sha256": "6eaf5739f86babca090b3f7a672ac90f85f22725138077263cd277cce90c0322",
-      "size": 105785,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_ja-Dfz1XQDf.js"
+      "path": "runtime/frontend/dist/assets/ja-BYEQ-lwl.js",
+      "sha256": "dca3b6d6d300a87edf07fdfcf74ce699821aacbb207fab5a506efc55edf76f4a",
+      "size": 105788,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_ja-BYEQ-lwl.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/ko-DCndIfcS.js",
-      "sha256": "86cec476121bd5ff0e8d84de1c2caee1978ee2e472924aba9916d41d0382a01d",
-      "size": 100679,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_ko-DCndIfcS.js"
+      "path": "runtime/frontend/dist/assets/ko-DbMX_76a.js",
+      "sha256": "ff08d51a2e64db8725eb0a8a4dc9c11704a8c0b8375a6aa71fcab803da7c43ff",
+      "size": 101696,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_ko-DbMX_76a.js"
     },
     {
       "path": "runtime/frontend/dist/assets/platformThemes-CWexaikq.js",
-      "sha256": "78cc868906e16b462354d0fe104822460179f6e67a6c6dc0f6ae746bf8c8b354",
-      "size": 4626,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_platformThemes-CWexaikq.js"
+      "sha256": "008f271f58b4d15e423d57a3d735ac8add87299cc238c0d36d71a1aa6a59047e",
+      "size": 4747,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_platformThemes-CWexaikq.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/PublishProgressModal-CPx-STJ_.js",
-      "sha256": "696b423152c00e4d7192db28d8f6c5f37533372b0a1b6e5004be691a0e5cef05",
-      "size": 37052,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_PublishProgressModal-CPx-STJ_.js"
+      "path": "runtime/frontend/dist/assets/PublishProgressModal-BCOkANa9.js",
+      "sha256": "b34f17d40b9a9f9b5cf1ec6c20ccf572c67d5ad78be0bb43673420929f64c904",
+      "size": 36692,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_PublishProgressModal-BCOkANa9.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/QueueHistoryView-Dco04JM2.js",
-      "sha256": "e56fef946f5f710c92331b89345599f36118cfa7fc56e7d911ed2e7270180b20",
-      "size": 124454,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_QueueHistoryView-Dco04JM2.js"
+      "path": "runtime/frontend/dist/assets/QueueHistoryView-DH_Ia3VZ.js",
+      "sha256": "7a741c711629329e2598de796bd02263ddb70f33ed9470d5e8b891319170d569",
+      "size": 131387,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_QueueHistoryView-DH_Ia3VZ.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/ru-DkVCA_MH.js",
-      "sha256": "12bbe9ea8290f858f45888bc86d218781699a6374c68bcd18bf102721f74ed03",
-      "size": 134146,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_ru-DkVCA_MH.js"
+      "path": "runtime/frontend/dist/assets/ru-BHgvpU1E.js",
+      "sha256": "93564cff83f4a92bd0947391118b291af3c0c06a3a6be43b5c22ff194d23a0d3",
+      "size": 134419,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_ru-BHgvpU1E.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/SelectDropdown-DFliL2u4.js",
-      "sha256": "c961da56054f3ecf33386eddc5041f7cc250f92952def32755b1e779d278dbef",
-      "size": 25219,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_SelectDropdown-DFliL2u4.js"
+      "path": "runtime/frontend/dist/assets/SelectDropdown-CDldbwMd.js",
+      "sha256": "d7154a07ae0791240333de987f0be750b9650c37bf4b8da04a27cb5e245eba61",
+      "size": 25756,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_SelectDropdown-CDldbwMd.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/SettingsView-BmzpAAI1.js",
-      "sha256": "f01160f9e47a6024ef42a8570365e422dc333bdf180ef59517eef5ef8a501bdf",
-      "size": 135120,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_SettingsView-BmzpAAI1.js"
+      "path": "runtime/frontend/dist/assets/SettingsView-C2pgytk5.js",
+      "sha256": "8751677a67be085cdca7f840473300568b31235420608ebf878a0fa080f8af1d",
+      "size": 135802,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_SettingsView-C2pgytk5.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/SwipeCarousel-CrPfYxZo.js",
-      "sha256": "aa3980e959fc6eae7cb20933bbd69b8680bb93824c1a7ff0926663a2dbd98db5",
-      "size": 335844,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_SwipeCarousel-CrPfYxZo.js"
+      "path": "runtime/frontend/dist/assets/SwipeCarousel-DNcoUFnB.js",
+      "sha256": "247964b4a06733d93dad9acc51b0c616b1a4414603e3beb96cd185b49bd9487c",
+      "size": 336548,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_SwipeCarousel-DNcoUFnB.js"
     },
     {
       "path": "runtime/frontend/dist/assets/vendor-icons-_RLnWH_W.js",
@@ -1857,15 +1857,15 @@
     },
     {
       "path": "runtime/frontend/dist/assets/ViewLayoutControls-DliEeIRs.js",
-      "sha256": "f67d79cce80a9a580ec1ed0e7005dd589d8cfc71c3c78884e77d179b71c9bb83",
-      "size": 14369,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_ViewLayoutControls-DliEeIRs.js"
+      "sha256": "689e8d20d4c814bf3c33bf507fdc12d6a57ba8d54b5423a7aabb459b7867498c",
+      "size": 13936,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_ViewLayoutControls-DliEeIRs.js"
     },
     {
-      "path": "runtime/frontend/dist/assets/zh-CN-B26u6bi8.js",
-      "sha256": "4a9b17d0283e416af4b5427cb1e94d5f4d6a81488f79cf25c0c2cea5c112b097",
-      "size": 87696,
-      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.6/runtime_frontend_dist_assets_zh-CN-B26u6bi8.js"
+      "path": "runtime/frontend/dist/assets/zh-CN-D2ZAbvP7.js",
+      "sha256": "361b4bb32719a9b042e89bde767e9c53295be73b4d0ca4bcf811707d00630771",
+      "size": 88663,
+      "url": "https://github.com/Haioner/postmation-releases/releases/download/v1.3.7/runtime_frontend_dist_assets_zh-CN-D2ZAbvP7.js"
     },
     {
       "path": "runtime/greenlet/_greenlet.cp314-win_amd64.pyd",
@@ -4420,5 +4420,5 @@
     }
   ],
   "generated_by": "scripts/publish_update.py",
-  "signature": "/VUp33m/kw7kIWTD2ZFsAMkp75+QcnjOoitxWpEkaAU/1SbqbR68Fxb+lsPPs2Bkt7Oevh/Me0MkCukIrS69Cw=="
+  "signature": "mncWtbnUPaQW+rkLJ6iLRX/IgaYIOt3tXcrLZL8gdkaeovaPrp2a1AJs5LTvDavJs80jz99eQF7EQkDHDfOLDA=="
 }

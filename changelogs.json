@@ -1,6 +1,52 @@
 {
   "versions": [
     {
+      "version": "1.3.5",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Publicações agendadas agora fazem tentativas automáticas reais em loop até o tempo limite configurado em caso de erro transitório (pulando erros permanentes como flair obrigatória ou comunidade restrita).",
+          "Na Agenda, clicar em qualquer rede com erro abre opções para Publicar Agora (somente aquela rede, mantendo os demais timers) ou Reagendar (data/hora personalizada ou Próximo Horário de Pico)."
+        ],
+        "en": [
+          "Scheduled posts now genuinely retry transient failures in a loop up to the configured time limit (skipping permanent errors like required flair or restricted communities).",
+          "In the Schedule, clicking any errored network pill opens options to Publish Now (single-network retry preserving other timers) or Reschedule (custom date/time or Next Peak Hour)."
+        ],
+        "es": [
+          "Las publicaciones programadas ahora reintentan errores transitorios en bucle hasta el tiempo límite configurado (omitiendo errores permanentes como flair obligatorio o comunidad restringida).",
+          "En la Agenda, hacer clic en cualquier red con error abre opciones para Publicar Ahora (solo esa red, conservando los demás temporizadores) o Reprogramar (fecha/hora o Próxima Hora Pico)."
+        ],
+        "fr": [
+          "Les publications programmées réessaient désormais réellement les erreurs temporaires en boucle jusqu'au délai configuré (hors erreurs permanentes comme flair requis ou communauté restreinte).",
+          "Dans l'Agenda, cliquer sur un réseau en erreur ouvre les options Publier maintenant (sans toucher aux autres minuteries) ou Replanifier (date/heure ou Prochaine heure de pointe)."
+        ],
+        "de": [
+          "Geplante Beiträge wiederholen vorübergehende Fehler jetzt wirklich in einer Schleife bis zum eingestellten Zeitlimit (dauerhafte Fehler wie Pflicht-Flair oder eingeschränkte Community werden übersprungen).",
+          "Im Zeitplan öffnet ein Klick auf ein fehlgeschlagenes Netzwerk die Optionen Jetzt veröffentlichen (nur dieses Netzwerk) oder Neu planen (Datum/Uhrzeit oder Nächste Spitzenzeit)."
+        ],
+        "it": [
+          "I post programmati ora ritentano davvero gli errori temporanei in ciclo fino al limite di tempo configurato (saltando errori permanenti come flair obbligatorio o community limitata).",
+          "In Agenda, cliccare su una rete in errore apre le opzioni Pubblica Ora (solo quella rete) o Riprogramma (data/ora o Prossima Ora di Punta)."
+        ],
+        "ja": [
+          "予約投稿で一時的なエラーが発生した場合、設定された制限時間まで自動で再試行ループするようになりました（必須flairや制限コミュニティなどの恒久エラーはスキップ）。",
+          "スケジュール画面でエラーのネットワークをクリックすると「今すぐ投稿」（他のタイマーを維持）または「再予約」（日時指定／次のピーク時間）を選べます。"
+        ],
+        "ko": [
+          "예약 게시에서 일시적 오류가 발생하면 설정된 제한 시간까지 자동으로 재시도 루프를 수행합니다(필수 flair, 제한된 커뮤니티 등 영구 오류는 건너뜀).",
+          "일정에서 오류가 난 네트워크를 클릭하면 지금 게시(다른 타이머 유지) 또는 다시 예약(날짜/시간 또는 다음 피크 시간)을 선택할 수 있습니다."
+        ],
+        "ru": [
+          "Запланированные посты теперь действительно повторяют временные ошибки в цикле до заданного лимита времени (пропуская постоянные ошибки вроде обязательного flair или ограничений сообщества).",
+          "В Расписании клик по сети с ошибкой открывает выбор: Опубликовать сейчас (только эта сеть, не трогая другие таймеры) или Перенести (дата/время или Ближайший пик)."
+        ],
+        "zh-CN": [
+          "定时发布在遇到临时错误时，现在会在设定的时间上限内真正循环自动重试（跳过必需 flair、受限社区等永久错误）。",
+          "在日程中点击任何出错的平台图标，即可选择“立即发布”（仅重试该平台，保留其他倒计时）或“重新安排”（自定义时间或下一个高峰时段）。"
+        ]
+      }
+    },
+    {
       "version": "1.3.4",
       "date": "2026-12-20",
       "highlights": {

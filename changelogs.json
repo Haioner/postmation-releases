@@ -1,6 +1,82 @@
 {
   "versions": [
     {
+      "version": "1.2.6",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Instruções extras (opcional) da IA em '1. Texto' agora são salvas separadamente para Título e Descrição.",
+          "Hashtags mais usadas (top 6) agora ficam salvas de forma independente — limpar a Agenda não apaga mais — e ganharam botão '×' para remover.",
+          "Corrigida a bolinha verde de status cortada no avatar do Gmail no cabeçalho de Email.",
+          "Configurações reorganizadas na ordem '1. Geral', '2. Sistema' e '3. IA', com versão duplicada removida do topo e cards ordenados em Versão e Atualizações, Local de Salvamento e Tentativas automáticas.",
+          "Verificação de atualizações instantânea via GitHub Releases (sem atraso de cache de 5 minutos)."
+        ],
+        "en": [
+          "Optional extra AI instructions in '1. Text' are now saved separately for Title and Description.",
+          "Top 6 most-used hashtags are now stored persistently (clearing the Schedule no longer wipes them) and include an '×' button to remove items.",
+          "Fixed the clipped green online status dot on the Gmail avatar in the Email header.",
+          "Settings reorganized as '1. General', '2. System', and '3. AI', duplicate version badge removed from the header, and System cards ordered: Version & Updates, Storage Location, Auto-retries.",
+          "Instant update checks via GitHub Releases (eliminating the 5-minute CDN cache delay)."
+        ],
+        "es": [
+          "Las instrucciones extras opcionales de IA en '1. Texto' ahora se guardan por separado para Título y Descripción.",
+          "Las 6 hashtags más usadas ahora se guardan de forma persistente (limpiar la Agenda no las borra) y tienen botón '×' para eliminarlas.",
+          "Se corrigió el punto verde de estado recortado en el avatar de Gmail en el encabezado de Email.",
+          "Configuración reorganizada en '1. General', '2. Sistema' y '3. IA', sin versión duplicada arriba y con tarjetas ordenadas: Versión y Actualizaciones, Ubicación de Guardado y Reintentos automáticos.",
+          "Comprobación de actualizaciones instantánea mediante GitHub Releases (sin retraso de caché de 5 minutos)."
+        ],
+        "fr": [
+          "Les instructions supplémentaires facultatives de l'IA dans '1. Texte' sont désormais enregistrées séparément pour le Titre et la Description.",
+          "Les 6 hashtags les plus utilisés sont conservés de façon persistante (vider l'Agenda ne les supprime plus) avec un bouton '×' pour les retirer.",
+          "Correction du point vert de statut coupé sur l'avatar Gmail dans l'en-tête E-mail.",
+          "Paramètres réorganisés en '1. Général', '2. Système' et '3. IA', badge de version en double retiré et cartes ordonnées : Version et mises à jour, Dossier de sauvegarde et Nouvelles tentatives automatiques.",
+          "Vérification instantanée des mises à jour via GitHub Releases (sans délai de cache de 5 minutes)."
+        ],
+        "de": [
+          "Optionale zusätzliche KI-Anweisungen in '1. Text' werden jetzt getrennt für Titel und Beschreibung gespeichert.",
+          "Die 6 meistgenutzten Hashtags bleiben dauerhaft gespeichert (das Leeren des Zeitplans löscht sie nicht mehr) und haben einen '×'-Button zum Entfernen.",
+          "Abgeschnittener grüner Statuspunkt am Gmail-Avatar im E-Mail-Header behoben.",
+          "Einstellungen neu geordnet: '1. Allgemein', '2. System' und '3. KI', doppelte Versionsanzeige entfernt und Karten in Reihenfolge: Version & Updates, Speicherort, Automatische Wiederholungen.",
+          "Sofortige Update-Prüfung über GitHub Releases (ohne 5-Minuten-Cache-Verzögerung)."
+        ],
+        "it": [
+          "Le istruzioni extra facoltative dell'IA in '1. Testo' ora vengono salvate separatamente per Titolo e Descrizione.",
+          "I 6 hashtag più usati restano salvati in modo persistente (svuotare l'Agenda non li cancella) e hanno il pulsante '×' per rimuoverli.",
+          "Risolto il pallino verde di stato tagliato sull'avatar Gmail nell'intestazione Email.",
+          "Impostazioni riorganizzate in '1. Generale', '2. Sistema' e '3. IA', badge versione duplicato rimosso e schede ordinate: Versione e aggiornamenti, Percorso di salvataggio e Nuovi tentativi automatici.",
+          "Controllo aggiornamenti istantaneo tramite GitHub Releases (senza ritardo di cache di 5 minuti)."
+        ],
+        "ja": [
+          "「1. テキスト」のAI追加指示（任意）をタイトルと説明で別々に保存するようにしました。",
+          "よく使うハッシュタグ（上位6件）を独立して永続保存（スケジュールを消去しても削除されない）し、削除用の「×」ボタンを追加しました。",
+          "メール画面ヘッダーのGmailアバターの緑色ステータスドットが見切れる問題を修正しました。",
+          "設定タブを「1. 一般」「2. システム」「3. AI」の順に整理し、重複していたバージョン表示を削除し、システム内のカードを「バージョンとアップデート」「保存先」「自動再試行」の順に並べ替えました。",
+          "GitHub Releases経由でアップデート確認を即時反映（5分間のCDNキャッシュ遅延を解消）。"
+        ],
+        "ko": [
+          "'1. 텍스트'의 AI 추가 지시사항(선택)이 제목과 설명에 각각 따로 저장되도록 개선했습니다.",
+          "자주 쓰는 해시태그(상위 6개)를 별도로 영구 저장(일정을 비워도 유지됨)하며, 개별 삭제 '×' 버튼을 추가했습니다.",
+          "이메일 헤더의 Gmail 아바타에서 녹색 상태 점이 잘리던 문제를 수정했습니다.",
+          "설정 탭을 '1. 일반', '2. 시스템', '3. AI' 순서로 정리하고 중복 버전 배지를 제거했으며, 시스템 카드를 버전 및 업데이트, 저장 위치, 자동 재시도 순으로 정렬했습니다.",
+          "GitHub Releases를 통해 업데이트 확인이 즉시 반영됩니다(5분 캐시 지연 제거)."
+        ],
+        "ru": [
+          "Необязательные доп. инструкции ИИ в '1. Текст' теперь сохраняются отдельно для Заголовка и Описания.",
+          "Топ-6 часто используемых хэштегов теперь хранятся постоянно (очистка расписания их не удаляет) и получили кнопку '×' для удаления.",
+          "Исправлена обрезанная зелёная точка статуса на аватаре Gmail в шапке раздела Email.",
+          "Настройки упорядочены: '1. Общие', '2. Система' и '3. ИИ', убран дубль версии сверху, карточки в 'Система' идут в порядке: Версия и обновления, Папка сохранения, Автоповторы.",
+          "Мгновенная проверка обновлений через GitHub Releases (без 5-минутной задержки кэша)."
+        ],
+        "zh-CN": [
+          "「1. 文本」中的 AI 额外说明（可选）现在会为标题和描述分别独立保存。",
+          "最常使用的 6 个标签现已独立持久化保存（清空日程不会删除），并新增「×」按钮可单个移除。",
+          "修复了邮件顶部栏 Gmail 头像上的绿色在线状态圆点被裁切的问题。",
+          "设置标签页重新排序为「1. 常规」「2. 系统」「3. AI」，移除顶部重复的版本徽章，系统卡片依次为版本与更新、存储位置、自动重试。",
+          "通过 GitHub Releases 即时检查更新（消除 5 分钟 CDN 缓存延迟）。"
+        ]
+      }
+    },
+    {
       "version": "1.2.5",
       "date": "2026-12-20",
       "highlights": {

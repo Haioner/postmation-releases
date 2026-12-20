@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "1.2.7",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Progresso real de download e instalação da atualização (0% → 100%, MB baixados), com botão Cancelar.",
+          "Estado de atualização sincronizado globalmente entre '2. Sistema' e o aviso no canto inferior (mesmo ao trocar de aba).",
+          "Corrigido travamento infinito no download de atualizações (download assíncrono em background, skip por SHA-256 local e manifesto completo).",
+          "Aprimoramento de Título, Descrição e Email agora é um chat contínuo com IA — peça ajustes sem reenviar todo o contexto."
+        ],
+        "en": [
+          "Real download and install progress bar (0% → 100%, MB downloaded) with a Cancel button.",
+          "Update state synced globally between '2. System' and the corner notice (persists across tab switches).",
+          "Fixed infinite download hang (async background downloader, local SHA-256 skip, and full manifest).",
+          "Title, Description, and Email AI Improve now runs as a continuous chat — request tweaks with token-saving context."
+        ],
+        "es": [
+          "Progreso real de descarga e instalación (0% → 100%, MB descargados) con botón Cancelar.",
+          "Estado de actualización sincronizado globalmente entre '2. Sistema' y el aviso inferior (se mantiene al cambiar de pestaña).",
+          "Se corrigió el bloqueo infinito en la descarga de actualizaciones (descarga asíncrona, omisión por SHA-256 local y manifiesto completo).",
+          "Mejorar Título, Descripción y Email ahora funciona como chat continuo con IA para pedir ajustes ahorrando tokens."
+        ],
+        "fr": [
+          "Progression réelle du téléchargement et de l'installation (0% → 100%, Mo téléchargés) avec bouton Annuler.",
+          "État de mise à jour synchronisé entre '2. Système' et la notification en bas à droite (persiste en changeant d'onglet).",
+          "Correction du blocage infini lors du téléchargement (téléchargement asynchrone, SHA-256 local et manifeste complet).",
+          "L'amélioration IA du Titre, Description et E-mail devient un chat continu pour demander des ajustements en économisant des tokens."
+        ],
+        "de": [
+          "Echter Download- und Installationsfortschritt (0% → 100%, geladene MB) mit Abbrechen-Button.",
+          "Update-Status global zwischen '2. System' und dem Hinweis unten rechts synchronisiert (bleibt beim Tab-Wechsel erhalten).",
+          "Endloses Hängen beim Update-Download behoben (asynchroner Download, lokaler SHA-256-Skip, vollständiges Manifest).",
+          "KI-Verbesserung für Titel, Beschreibung und E-Mail ist jetzt ein fortlaufender Chat zum gezielten Anpassen."
+        ],
+        "it": [
+          "Avanzamento reale di download e installazione (0% → 100%, MB scaricati) con pulsante Annulla.",
+          "Stato aggiornamento sincronizzato globalmente tra '2. Sistema' e l'avviso in basso (resta cambiando scheda).",
+          "Risolto il blocco infinito del download (download asincrono, skip SHA-256 locale e manifesto completo).",
+          "Il miglioramento IA di Titolo, Descrizione ed Email ora è una chat continua per chiedere modifiche risparmiando token."
+        ],
+        "ja": [
+          "アップデートのダウンロード・インストール進捗をリアルタイム表示（0%→100%、MB表示）し、キャンセルボタンを追加しました。",
+          "「2. システム」と右下の通知でアップデート状態をグローバル同期（タブ切り替え後も維持）。",
+          "アップデートが無限にダウンロード中になる問題を修正（非同期バックグラウンド化・ローカルSHA-256スキップ・完全マニフェスト）。",
+          "タイトル・説明・メールのAI改善が継続チャット化され、トークンを抑えながら追加修正を依頼できます。"
+        ],
+        "ko": [
+          "업데이트 다운로드 및 설치의 실제 진행률(0% → 100%, MB 표시)과 취소 버튼을 추가했습니다.",
+          "'2. 시스템'과 우측 하단 알림 간 업데이트 상태를 전역 동기화합니다(탭 전환 시에도 유지).",
+          "업데이트 다운로드 무한 대기 문제를 수정했습니다(비동기 백그라운드, 로컬 SHA-256 건너뛰기, 전체 매니페스트).",
+          "제목, 설명, 이메일 AI 개선이 연속 채팅으로 전환되어 토큰을 절약하며 수정 요청을 할 수 있습니다."
+        ],
+        "ru": [
+          "Реальный прогресс загрузки и установки обновления (0% → 100%, МБ) с кнопкой Отмена.",
+          "Статус обновления синхронизируется между '2. Система' и нижним уведомлением (сохраняется при смене вкладок).",
+          "Исправлено бесконечное зависание загрузки (асинхронная загрузка, пропуск по локальному SHA-256 и полный манифест).",
+          "ИИ-улучшение Заголовка, Описания и Email теперь работает как чат — просите правки без повторной отправки всего контекста."
+        ],
+        "zh-CN": [
+          "更新下载与安装显示真实进度（0% → 100%、已下载 MB），并新增取消按钮。",
+          "「2. 系统」与右下角提示的更新状态全局同步（切换标签页后依然保持）。",
+          "修复更新下载无限卡住的问题（后台异步下载、本地 SHA-256 跳过、完整清单）。",
+          "标题、描述与邮件的 AI 优化现已升级为连续对话，可节省 token 地继续提出修改要求。"
+        ]
+      }
+    },
+    {
       "version": "1.2.6",
       "date": "2026-12-20",
       "highlights": {

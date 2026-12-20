@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "1.2.8",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Chat de ajustes da IA movido para a barra lateral direita / janela flutuante do monitor da IA (área de sugestões mais limpa).",
+          "Corrigido o aprimoramento e follow-up de IA para reescrever 3 variações distintas preservando quebras de linha (\\n\\n) em vez de repetir o original.",
+          "Lista de 'Redes' em '3. Redes' agora tem scroll interno quando há muitos grupos/comunidades."
+        ],
+        "en": [
+          "AI follow-up chat moved into the right sidebar / floating AI monitor popup (cleaner suggestion cards area).",
+          "Fixed AI improve and follow-up prompts to genuinely rewrite 3 distinct variations while preserving line breaks (\\n\\n).",
+          "The 'Networks' sidebar in '3. Networks' now scrolls internally when there are many groups/communities."
+        ],
+        "es": [
+          "El chat de ajustes de IA se movió a la barra lateral derecha / ventana flotante del monitor de IA (sugerencias más limpias).",
+          "Se corrigió el prompt de mejora y seguimiento para reescribir 3 variaciones distintas preservando saltos de línea (\\n\\n).",
+          "La lista 'Redes' en '3. Redes' ahora tiene desplazamiento interno cuando hay muchos grupos/comunidades."
+        ],
+        "fr": [
+          "Le chat d'ajustements IA est déplacé dans la barre latérale droite / fenêtre flottante du moniteur IA.",
+          "Correction du prompt d'amélioration et de suivi pour générer 3 réécritures distinctes en conservant les sauts de ligne (\\n\\n).",
+          "La liste 'Réseaux' dans '3. Réseaux' dispose désormais d'un défilement interne avec beaucoup de groupes."
+        ],
+        "de": [
+          "KI-Folgechat in die rechte Seitenleiste / das schwebende KI-Monitorfenster verschoben (sauberere Vorschläge).",
+          "KI-Verbesserung und Folge-Prompts korrigiert: 3 echte unterschiedliche Varianten mit erhaltenen Zeilenumbrüchen (\\n\\n).",
+          "Die Liste 'Netzwerke' in '3. Netzwerke' scrollt jetzt intern bei vielen Gruppen/Communitys."
+        ],
+        "it": [
+          "Chat di modifiche IA spostata nella barra laterale destra / finestra flottante del monitor IA.",
+          "Corretti i prompt di miglioramento e follow-up IA per generare 3 riscritture distinte preservando gli a capo (\\n\\n).",
+          "L'elenco 'Reti' in '3. Reti' ora scorre internamente quando ci sono molti gruppi/community."
+        ],
+        "ja": [
+          "AI調整チャットを右サイドバー／フローティングAIモニターへ移動し、提案エリアをすっきり整理しました。",
+          "AI改善とフォローアップで元の文をそのまま繰り返さず、改行（\\n\\n）を保った3つの異なる書き換えを生成するよう修正しました。",
+          "「3. ネットワーク」の左リストに内部スクロールを追加しました。"
+        ],
+        "ko": [
+          "AI 추가 조정 채팅을 오른쪽 사이드바 / 플로팅 AI 모니터 창으로 이동했습니다.",
+          "AI 개선 및 후속 요청 시 원문을 반복하지 않고 줄바꿈(\\n\\n)을 유지한 3가지 다른 문안을 생성하도록 수정했습니다.",
+          "'3. 네트워크'의 왼쪽 목록이 그룹/커뮤니티가 많을 때 내부 스크롤되도록 개선했습니다."
+        ],
+        "ru": [
+          "Чат правок ИИ перенесён в правую боковую панель / плавающее окно монитора ИИ.",
+          "Исправлены промпты улучшения и уточнения ИИ: 3 разных перефразирования с сохранением переносов строк (\\n\\n).",
+          "Список 'Сети' в '3. Сети' теперь прокручивается внутри при большом количестве групп/сообществ."
+        ],
+        "zh-CN": [
+          "AI 调整对话已移至右侧边栏／浮动 AI 监控窗口，建议区域更加清爽。",
+          "修复 AI 优化与追问提示词，改为保留换行（\\n\\n）并生成 3 个不同的改写版本，不再重复原文。",
+          "「3. 平台」左侧列表在群组/社区较多时支持内部滚动。"
+        ]
+      }
+    },
+    {
       "version": "1.2.7",
       "date": "2026-12-20",
       "highlights": {

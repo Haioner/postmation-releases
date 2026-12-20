@@ -1,6 +1,52 @@
 {
   "versions": [
     {
+      "version": "1.3.8",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Corrigido erro ao clicar em \"Parar agendamento\" (ou reagendar) uma rede específica na Agenda.",
+          "Grupos do Facebook sem campo para postar, com permissão restrita ou aguardando aprovação agora são pulados automaticamente nas novas tentativas (inclusive no agendamento em segundo plano)."
+        ],
+        "en": [
+          "Fixed an error when clicking \"Stop schedule\" (or rescheduling) an individual network in the Schedule.",
+          "Facebook groups with no post box, restricted permission, or awaiting approval are now automatically skipped during retries (including background scheduled retries)."
+        ],
+        "es": [
+          "Corregido el error al hacer clic en \"Detener programación\" (o reprogramar) una red específica en la Agenda.",
+          "Los grupos de Facebook sin campo para publicar, con permiso restringido o pendientes de aprobación ahora se omiten automáticamente en los reintentos (incluyendo en segundo plano)."
+        ],
+        "fr": [
+          "Correction de l'erreur lors du clic sur \"Arrêter la programmation\" (ou la reprogrammation) d'un réseau spécifique dans l'Agenda.",
+          "Les groupes Facebook sans champ de publication, à permission restreinte ou en attente d'approbation sont désormais ignorés automatiquement lors des nouvelles tentatives (y compris en arrière-plan)."
+        ],
+        "de": [
+          "Fehler beim Klicken auf \"Planung stoppen\" (oder Neuplanen) für ein einzelnes Netzwerk im Zeitplan behoben.",
+          "Facebook-Gruppen ohne Beitragsfeld, mit eingeschränkter Berechtigung oder ausstehender Genehmigung werden bei automatischen Wiederholungen (auch im Hintergrund) nun übersprungen."
+        ],
+        "it": [
+          "Risolto l'errore cliccando su \"Ferma programmazione\" (o riprogrammando) una singola rete in Agenda.",
+          "I gruppi Facebook senza campo per pubblicare, con permessi limitati o in attesa di approvazione ora vengono saltati automaticamente nei tentativi successivi (anche in background)."
+        ],
+        "ja": [
+          "スケジュール画面で個別のネットワークの「予約を停止」（および再予約）時に発生していたエラーを修正しました。",
+          "投稿欄がない、権限が制限されている、または承認待ちのFacebookグループは、自動リトライ（バックグラウンド予約を含む）時に自動でスキップされるようになりました。"
+        ],
+        "ko": [
+          "일정에서 개별 네트워크의 '예약 중지'(및 일정 변경) 클릭 시 발생하던 오류를 수정했습니다.",
+          "게시 입력란이 없거나 권한이 제한되었거나 승인 대기 중인 Facebook 그룹은 자동 재시도(백그라운드 예약 포함) 시 자동으로 건너뜁니다."
+        ],
+        "ru": [
+          "Исправлена ошибка при нажатии «Остановить расписание» (и перепланировании) для отдельной сети в Расписании.",
+          "Группы Facebook без поля для публикации, с ограниченными правами или ожидающие одобрения теперь автоматически пропускаются при повторных попытках (включая фоновое расписание)."
+        ],
+        "zh-CN": [
+          "修复了在日程中点击单个平台的“停止定时”（或重新定时）时报错的问题。",
+          "没有发帖输入框、权限受限或等待审核的 Facebook 群组现在会在自动重试（包括后台定时重试）中自动跳过。"
+        ]
+      }
+    },
+    {
       "version": "1.3.7",
       "date": "2026-12-20",
       "highlights": {

@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "1.2.9",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Em '3. Redes', corrigido o corte na borda dos checkboxes e reduzida a altura da lista lateral para dar folga acima do botão Voltar.",
+          "Botões de progresso da atualização não quebram mais linha em Configurações nem no aviso inferior.",
+          "Chat de aprimoramento da IA agora exibe conversa cronológica scrollável (IA → Você → IA → Você) com sugestões formatadas em vez de JSON cru.",
+          "Reforçado o rewrite da IA com detecção automática de cópia/duplicata e retry para manter 3 sugestões únicas preservando quebras de linha (\\n\\n)."
+        ],
+        "en": [
+          "Fixed checkbox ring clipping and reduced the scrollable 'Networks' sidebar height in '3. Networks' for clean spacing above Back.",
+          "Prevented update progress buttons from wrapping onto two lines in Settings and the bottom-right update notice.",
+          "AI Improve chat now displays a true scrollable chronological thread (AI → You → AI → You) with clean formatted suggestions instead of raw JSON.",
+          "Strengthened AI rewriting with automatic verbatim/duplicate detection and retry to keep 3 distinct suggestions while preserving line breaks (\\n\\n)."
+        ],
+        "es": [
+          "En '3. Redes', se corrigió el recorte del borde de los checkboxes y se redujo la altura lateral para dejar espacio sobre Volver.",
+          "Los botones de progreso de actualización ya no se dividen en dos líneas en Configuración ni en el aviso inferior.",
+          "El chat de mejora IA ahora muestra una conversación cronológica desplazable (IA → Tú → IA → Tú) con sugerencias limpias en lugar de JSON sin formato.",
+          "Se reforzó la reescritura IA con detección automática de copias/duplicados y reintento para mantener 3 sugerencias únicas preservando saltos de línea (\\n\\n)."
+        ],
+        "fr": [
+          "Dans '3. Réseaux', correction du rognage des cases à cocher et hauteur réduite pour laisser de l'espace au-dessus de Retour.",
+          "Les boutons de progression de mise à jour ne passent plus sur deux lignes dans Paramètres et la notification.",
+          "Le chat d'amélioration IA affiche désormais un fil chronologique défilable (IA → Vous → IA → Vous) avec suggestions formatées.",
+          "Réécriture IA renforcée avec détection automatique des copies/doublons et nouvel essai pour 3 suggestions uniques avec sauts de ligne (\\n\\n)."
+        ],
+        "de": [
+          "In '3. Netzwerke' wurde das Abschneiden der Checkbox-Ränder behoben und die Seitenleiste für mehr Abstand über Zurück verkürzt.",
+          "Update-Fortschrittsbuttons brechen in den Einstellungen und im Hinweis unten rechts nicht mehr um.",
+          "Der KI-Verbesserungschat zeigt jetzt einen chronologischen Verlauf (KI → Du → KI → Du) mit sauber formatierten Vorschlägen statt rohem JSON.",
+          "KI-Umschreibung verstärkt mit automatischer Kopier-/Duplikaterkennung für 3 einzigartige Varianten mit Zeilenumbrüchen (\\n\\n)."
+        ],
+        "it": [
+          "In '3. Reti', risolto il taglio del bordo delle checkbox e ridotta l'altezza per dare spazio sopra Indietro.",
+          "I pulsanti di avanzamento aggiornamento non vanno più a capo in Impostazioni e nell'avviso in basso.",
+          "La chat di miglioramento IA ora mostra una cronologia scorrevole (IA → Tu → IA → Tu) con suggerimenti formattati invece di JSON grezzo.",
+          "Riscrittura IA rafforzata con rilevamento automatico di copie/duplicati per 3 suggerimenti unici preservando gli a capo (\\n\\n)."
+        ],
+        "ja": [
+          "「3. ネットワーク」でチェックボックス枠の見切れを修正し、戻るボタンとの余白を確保するため高さを調整しました。",
+          "設定画面と右下通知のアップデート進捗ボタンが2行に折り返されないように修正しました。",
+          "AI改善チャットを生JSONではなく整形された提案付きのスクロール可能な時系列チャット（AI → あなた → AI → あなた）に改善しました。",
+          "原文コピー・重複の自動検出と再試行を追加し、改行（\\n\\n）を保った3つのユニークな提案を生成するように強化しました。"
+        ],
+        "ko": [
+          "'3. 네트워크'에서 체크박스 테두리 잘림을 수정하고 뒤로 버튼 위 여백을 확보하도록 높이를 조정했습니다.",
+          "설정 및 우측 하단 알림의 업데이트 진행 버튼이 두 줄로 줄바꿈되지 않도록 수정했습니다.",
+          "AI 개선 채팅을 원시 JSON 대신 깔끔하게 포맷된 스크롤 가능 시간순 대화(AI → 사용자 → AI → 사용자)로 개선했습니다.",
+          "원문 복사/중복 자동 감지 및 재시도를 추가해 줄바꿈(\\n\\n)을 유지하며 서로 다른 3가지 제안을 생성합니다."
+        ],
+        "ru": [
+          "В '3. Сети' исправлена обрезка рамок чекбоксов и уменьшена высота списка для отступа над кнопкой Назад.",
+          "Кнопки прогресса обновления больше не переносятся на две строки в Настройках и нижнем уведомлении.",
+          "Чат улучшения ИИ теперь показывает прокручиваемую хронологическую ленту (ИИ → Вы → ИИ → Вы) вместо сырого JSON.",
+          "Усилена переформулировка ИИ с авто-обнаружением копий/дубликатов и повтором для 3 уникальных вариантов с переносами строк (\\n\\n)."
+        ],
+        "zh-CN": [
+          "修复「3. 平台」复选框边框被裁切的问题，并降低侧栏高度以留出返回按钮上方的间距。",
+          "防止设置页和右下角提示中的更新进度按钮换行。",
+          "AI 优化对话现在显示可滚动的按时间顺序聊天记录（AI → 你 → AI → 你），并使用整洁格式替代原始 JSON。",
+          "增强 AI 改写：自动检测照搬原文或重复内容并重试，保留换行（\\n\\n）并生成 3 条独特建议。"
+        ]
+      }
+    },
+    {
       "version": "1.2.8",
       "date": "2026-12-20",
       "highlights": {

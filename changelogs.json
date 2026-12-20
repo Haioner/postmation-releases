@@ -1,0 +1,708 @@
+{
+  "versions": [
+    {
+      "version": "1.2.4",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Novo modal de Changelog exibido automaticamente na primeira abertura de cada versão (e acessível a qualquer momento nas Configurações).",
+          "Histórico completo de versões anteriores com seletor de versão e tradução em todos os idiomas.",
+          "Atualizações automáticas ativadas via GitHub Releases, com botão discreto no canto da tela para baixar e reiniciar.",
+          "Novo card 'Versão e Atualizações' nas Configurações com verificação manual de atualizações."
+        ],
+        "en": [
+          "New Changelog modal shown automatically on first launch of each version (and accessible anytime in Settings).",
+          "Full history of previous versions with version selector and translations in all languages.",
+          "Automatic updates enabled via GitHub Releases, with a compact corner button to download and restart.",
+          "New 'Version & Updates' card in Settings with manual update check."
+        ],
+        "es": [
+          "Nuevo modal de registro de cambios (Changelog) que se muestra automáticamente la primera vez que se abre cada versión.",
+          "Historial completo de versiones anteriores con selector de versión e idiomas.",
+          "Actualizaciones automáticas activadas mediante GitHub Releases, con botón compacto en la esquina.",
+          "Nueva tarjeta 'Versión y Actualizaciones' en Configuración con comprobación manual."
+        ],
+        "fr": [
+          "Nouvelle fenêtre de Changelog affichée automatiquement au premier lancement de chaque version.",
+          "Historique complet des versions précédentes avec sélecteur de version multilingue.",
+          "Mises à jour automatiques activées via GitHub Releases avec bouton compact dans le coin.",
+          "Nouvelle carte 'Version et Mises à jour' dans les Paramètres avec vérification manuelle."
+        ],
+        "de": [
+          "Neues Changelog-Fenster wird beim ersten Start jeder Version automatisch angezeigt.",
+          "Vollständiger Versionsverlauf mit Versionsauswahl in allen Sprachen.",
+          "Automatische Updates über GitHub Releases mit kompaktem Button in der Ecke.",
+          "Neue Karte 'Version & Updates' in den Einstellungen mit manueller Update-Prüfung."
+        ],
+        "it": [
+          "Nuovo modale Changelog mostrato automaticamente al primo avvio di ogni versione.",
+          "Cronologia completa delle versioni precedenti con selettore multilingua.",
+          "Aggiornamenti automatici attivi tramite GitHub Releases con pulsante compatto nell'angolo.",
+          "Nuova scheda 'Versione e Aggiornamenti' nelle Impostazioni con controllo manuale."
+        ],
+        "ja": [
+          "新バージョンの初回起動時に更新履歴（Changelog）モーダルを自動表示します。",
+          "全言語対応のバージョン選択付き履歴ビューを追加しました。",
+          "GitHub Releasesによる自動アップデートを有効化し、画面隅のボタンから更新できます。",
+          "設定に手動アップデート確認ができる「バージョンとアップデート」カードを追加しました。"
+        ],
+        "ko": [
+          "새 버전 첫 실행 시 변경 로그(Changelog) 모달이 자동으로 표시됩니다.",
+          "모든 언어로 번역된 이전 버전 기록 및 버전 선택기를 제공합니다.",
+          "GitHub Releases 기반 자동 업데이트가 활성화되어 화면 모서리 버튼으로 간편하게 업데이트할 수 있습니다.",
+          "설정에 수동 업데이트 확인이 가능한 '버전 및 업데이트' 카드를 추가했습니다."
+        ],
+        "ru": [
+          "Новое окно списка изменений (Changelog) автоматически показывается при первом запуске новой версии.",
+          "Полная история прошлых версий с выбором версии на всех языках.",
+          "Включены автообновления через GitHub Releases с компактной кнопкой в углу экрана.",
+          "Добавлена карточка 'Версия и обновления' в Настройках с ручной проверкой."
+        ],
+        "zh-CN": [
+          "新版本首次启动时自动显示更新日志（Changelog）弹窗。",
+          "提供多语言历史版本记录和版本选择器。",
+          "通过 GitHub Releases 启用自动更新，并在屏幕角落提供简洁的更新按钮。",
+          "设置中新增“版本与更新”卡片，支持手动检查更新。"
+        ]
+      }
+    },
+    {
+      "version": "1.2.3",
+      "date": "2026-12-20",
+      "highlights": {
+        "pt-BR": [
+          "Sincronização de anexos entre Reddit principal e comunidades (com sobrescrita independente por grupo).",
+          "Aprimoramento de descrição por IA em '1. Texto' agora usa a descrição como conteúdo principal quando preenchida.",
+          "Removido prefixo indesejado 'Texto:' gerado pela IA ao adaptar posts em '3. Redes'.",
+          "Campo de instruções extras da IA virou área de texto autoajustável.",
+          "Título do YouTube agora quebra linha automaticamente nos previews ('3. Redes' e '4. Enviar').",
+          "Horário de pico unificado em um único item na Agenda com timers individuais por rede e cancelamento por clique.",
+          "Agendamentos nativos/API (como YouTube API) agora mostram contagem regressiva na Agenda até o horário.",
+          "Reagendamento automático (rollover) quando o PC esteve desligado no horário marcado.",
+          "Novo botão 'Parar Todos' e visual mais organizado na Agenda (data/hora agendada em azul separada de 'Criado:')."
+        ],
+        "en": [
+          "Media attachment sync between main Reddit and communities (with independent per-group override).",
+          "AI description improvement in '1. Text' now treats existing description as primary content.",
+          "Removed unwanted leading 'Text:' / 'Texto:' labels echoed by AI when adapting posts.",
+          "AI extra instructions field is now an auto-resizing textarea.",
+          "YouTube title now wraps cleanly in previews ('3. Networks' and '4. Send').",
+          "Peak-hour scheduling unified into a single Agenda card with per-network timers and click-to-cancel.",
+          "Native/API schedules (like YouTube API) now display countdown timers until publish time.",
+          "Automatic schedule rollover if the PC was turned off at the scheduled time.",
+          "Added 'Stop All' button and cleaner Agenda layout separating scheduled date/time from creation date."
+        ],
+        "es": [
+          "Sincronización de adjuntos entre Reddit principal y comunidades.",
+          "La mejora de descripción con IA prioriza la descripción actual cuando tiene texto.",
+          "Eliminado el prefijo 'Texto:' generado por la IA al adaptar publicaciones.",
+          "El campo de instrucciones extras de IA ahora es un área de texto autoajustable.",
+          "El título de YouTube ahora tiene ajuste de línea automático en las vistas previas.",
+          "Horario pico unificado en una sola tarjeta de Agenda con temporizadores por red.",
+          "Los envíos programados por API (como YouTube) ahora muestran cuenta regresiva.",
+          "Reprogramación automática si el PC estaba apagado a la hora programada.",
+          "Nuevo botón 'Detener Todos' y diseño más claro en la Agenda."
+        ],
+        "fr": [
+          "Synchronisation des médias entre Reddit principal et les communautés.",
+          "L'amélioration IA donne désormais la priorité à la description existante.",
+          "Suppression du préfixe 'Texto:' / 'Text:' généré par l'IA lors de l'adaptation.",
+          "Le champ d'instructions supplémentaires IA s'ajuste automatiquement.",
+          "Le titre YouTube passe désormais à la ligne dans les aperçus.",
+          "Planification aux heures de pointe regroupée dans une seule carte d'Agenda avec minuteurs par réseau.",
+          "Les programmations API (ex. YouTube) affichent désormais le compte à rebours.",
+          "Report automatique si le PC était éteint à l'heure prévue.",
+          "Nouveau bouton 'Tout Arrêter' et mise en page améliorée dans l'Agenda."
+        ],
+        "de": [
+          "Medien-Synchronisierung zwischen Reddit-Hauptprofil und Communities.",
+          "KI-Beschreibungsverbesserung nutzt vorhandene Beschreibung als Hauptinhalt.",
+          "Unerwünschtes Präfix 'Texto:' / 'Text:' bei KI-Anpassungen entfernt.",
+          "Feld für zusätzliche KI-Anweisungen passt sich jetzt automatisch an.",
+          "YouTube-Titel bricht in Vorschauen automatisch um.",
+          "Stoßzeiten-Planung in einer einzigen Agenda-Karte mit einzelnen Timern pro Netzwerk.",
+          "API-Zeitpläne (z. B. YouTube API) zeigen jetzt einen Countdown an.",
+          "Automatische Verschiebung, wenn der PC zur geplanten Zeit ausgeschaltet war.",
+          "Neuer Button 'Alle Stoppen' und übersichtlicheres Agenda-Layout."
+        ],
+        "it": [
+          "Sincronizzazione degli allegati tra Reddit principale e community.",
+          "Il miglioramento AI dà priorità alla descrizione esistente quando presente.",
+          "Rimosso il prefisso 'Texto:' / 'Text:' generato dall'AI nell'adattamento.",
+          "Il campo istruzioni extra AI ora è un'area di testo ridimensionabile.",
+          "Il titolo di YouTube ora va a capo automaticamente nelle anteprime.",
+          "Programmazione orari di punta unificata in una sola scheda Agenda con timer per rete.",
+          "Le programmazioni API (es. YouTube) ora mostrano il conto alla rovescia.",
+          "Ripianificazione automatica se il PC era spento all'ora prevista.",
+          "Nuovo pulsante 'Ferma Tutto' e layout più pulito nell'Agenda."
+        ],
+        "ja": [
+          "Reddit本体とコミュニティ間で添付ファイルを同期できるようにしました。",
+          "AIの説明改善で、既存の本文がある場合は本文を主体として扱うよう改善しました。",
+          "AI適応時に先頭へ付く不要な「Texto:」「Text:」を自動除去しました。",
+          "AIの追加指示欄を自動リサイズ対応テキストエリアに変更しました。",
+          "YouTubeプレビューのタイトルが自動で折り返されるようになりました。",
+          "ピーク時間予約を1つの予定カードに統合し、SNSごとのタイマーと個別停止に対応しました。",
+          "YouTube API等のネイティブ予約でもカウントダウンを表示するようになりました。",
+          "予定時刻にPCがオフだった場合の自動繰り越しに対応しました。",
+          "「すべて停止」ボタンを追加し、予定日時と作成日時の表示を整理しました。"
+        ],
+        "ko": [
+          "Reddit 기본 계정과 커뮤니티 간 첨부 파일 동기화를 추가했습니다.",
+          "AI 설명 개선 시 기존 설명이 있으면 설명을 중심으로 개선하도록 변경했습니다.",
+          "AI 변환 시 앞부분에 붙는 불필요한 'Texto:' / 'Text:' 접두사를 제거했습니다.",
+          "AI 추가 지시 입력란을 자동 높이 조절 텍스트 영역으로 변경했습니다.",
+          "YouTube 미리보기 제목이 자동으로 줄바꿈됩니다.",
+          "피크 시간 예약을 하나의 일정 카드로 통합하고 네트워크별 타이머와 개별 중지를 지원합니다.",
+          "YouTube API 등 기본 예약도 카운트다운 타이머를 표시합니다.",
+          "예약 시간에 PC가 꺼져 있었을 때 자동 이월(롤오버)을 지원합니다.",
+          "'모두 중지' 버튼을 추가하고 일정 레이아웃을 정리했습니다."
+        ],
+        "ru": [
+          "Синхронизация вложений между основным Reddit и сообществами.",
+          "Улучшение описания ИИ теперь использует существующий текст как основной.",
+          "Удален лишний префикс 'Texto:' / 'Text:' при адаптации постов ИИ.",
+          "Поле дополнительных инструкций ИИ теперь автоматически меняет высоту.",
+          "Заголовок YouTube теперь корректно переносится в предпросмотре.",
+          "Планирование пикового времени объединено в одну карточку с таймерами для каждой сети.",
+          "Отложенные публикации через API (например, YouTube) теперь показывают обратный отсчет.",
+          "Автоматический перенос расписания, если ПК был выключен в назначенное время.",
+          "Добавлена кнопка 'Остановить Все' и улучшена верстка расписания."
+        ],
+        "zh-CN": [
+          "支持 Reddit 主账号与社区之间的附件同步（组内可独立覆盖）。",
+          "AI 优化描述时，若已有正文则优先保留正文结构与长度。",
+          "自动移除 AI 适配时多余的 'Texto:' / 'Text:' 前缀。",
+          "AI 额外指令输入框改为自适应高度的文本框。",
+          "YouTube 预览标题支持自动换行显示。",
+          "高峰期定时合并为单个日程卡片，支持各平台独立倒计时与点击取消。",
+          "YouTube API 等平台原生定时任务现在也会显示倒计时。",
+          "若电脑在定时时间关机，重启后自动顺延到下次时间。",
+          "新增“全部停止”按钮并优化日程时间显示布局。"
+        ]
+      }
+    },
+    {
+      "version": "1.2.2",
+      "date": "2026-12-19",
+      "highlights": {
+        "pt-BR": [
+          "LinkedIn agora aguarda a finalização real do upload de vídeo (protocolo Voyager/DMS) antes de clicar em Publicar.",
+          "Detecção automática de chunks multipart e confirmação exata via finalizeUpload."
+        ],
+        "en": [
+          "LinkedIn now waits for real video upload completion (Voyager/DMS protocol) before clicking Post.",
+          "Added multipart chunk tracking and exact finalizeUpload confirmation."
+        ],
+        "es": [
+          "LinkedIn ahora espera a que termine la subida real del video (Voyager/DMS) antes de publicar.",
+          "Detección de fragmentos multipart y confirmación exacta con finalizeUpload."
+        ],
+        "fr": [
+          "LinkedIn attend désormais la fin réelle du téléversement vidéo (Voyager/DMS) avant de publier.",
+          "Suivi des chunks multipart et confirmation exacte via finalizeUpload."
+        ],
+        "de": [
+          "LinkedIn wartet nun auf den vollständigen Video-Upload (Voyager/DMS), bevor gepostet wird.",
+          "Multipart-Chunk-Erkennung und genaue finalizeUpload-Bestätigung."
+        ],
+        "it": [
+          "LinkedIn ora attende il completamento reale del caricamento video (Voyager/DMS) prima di pubblicare.",
+          "Tracciamento dei chunk multipart e conferma esatta tramite finalizeUpload."
+        ],
+        "ja": [
+          "LinkedInで動画アップロード完了（Voyager/DMS）を確実に待ってから投稿するよう修正しました。",
+          "マルチパートチャンク追跡とfinalizeUpload完了検知を追加しました。"
+        ],
+        "ko": [
+          "LinkedIn에서 게시 클릭 전 실제 동영상 업로드 완료(Voyager/DMS)를 기다리도록 수정했습니다.",
+          "멀티파트 청크 추적 및 finalizeUpload 완료 확인을 추가했습니다."
+        ],
+        "ru": [
+          "LinkedIn теперь ждет полного завершения загрузки видео (Voyager/DMS) перед публикацией.",
+          "Добавлено отслеживание multipart-частей и подтверждение finalizeUpload."
+        ],
+        "zh-CN": [
+          "LinkedIn 现在会等待视频真正上传完成（Voyager/DMS）后再点击发布。",
+          "新增分片上传追踪与 finalizeUpload 精确完成检测。"
+        ]
+      }
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-12-18",
+      "highlights": {
+        "pt-BR": [
+          "Corrigidos travamentos de upload de vídeo no X (Twitter) e em comunidades do Reddit.",
+          "Corrigido falso positivo de 'Post publicado!' no Reddit e opção 'Vídeo como GIF' via Shadow DOM.",
+          "Agendamento com vídeo no Bluesky direcionado ao Agendador do Windows e exibição completa de redes na Agenda.",
+          "Instrução geral da IA aplicada globalmente, tempo limite configurável para agendamentos e correções visuais no envio."
+        ],
+        "en": [
+          "Fixed video upload hangs on X (Twitter) and Reddit communities.",
+          "Fixed false positive 'Post published!' on Reddit and 'Video as GIF' toggle inside Shadow DOM.",
+          "Bluesky video schedules routed to Windows Task Scheduler and full pending network display in Agenda.",
+          "Global AI instruction applied everywhere, configurable scheduled timeout, and Send UI refinements."
+        ],
+        "es": [
+          "Corregidos bloqueos al subir videos en X (Twitter) y comunidades de Reddit.",
+          "Corregido falso positivo de publicación en Reddit y opción 'Video como GIF'.",
+          "Programación con video de Bluesky enviada al Programador de Windows.",
+          "Instrucción global de IA aplicada en todo, tiempo límite configurable y mejoras visuales."
+        ],
+        "fr": [
+          "Correction des blocages d'envoi vidéo sur X (Twitter) et communautés Reddit.",
+          "Correction du faux positif de publication sur Reddit et de l'option 'Vidéo en GIF'.",
+          "Programmation vidéo Bluesky redirigée vers le Planificateur Windows.",
+          "Instruction IA globale appliquée partout et délai d'expiration programmable configurable."
+        ],
+        "de": [
+          "Video-Upload-Hänger auf X (Twitter) und in Reddit-Communities behoben.",
+          "Falsch-Positiv auf Reddit und Option 'Video als GIF' korrigiert.",
+          "Bluesky-Video-Zeitpläne werden über den Windows-Taskplaner ausgeführt.",
+          "Globale KI-Anweisung überall aktiv und konfigurierbares Zeitplan-Timeout."
+        ],
+        "it": [
+          "Risolti blocchi di caricamento video su X (Twitter) e community Reddit.",
+          "Corretto falso positivo di pubblicazione su Reddit e opzione 'Video come GIF'.",
+          "Programmazioni video Bluesky instradate all'Utilità di pianificazione di Windows.",
+          "Istruzione AI globale ovunque e timeout programmazioni configurabile."
+        ],
+        "ja": [
+          "X (Twitter) および Reddit コミュニティの動画アップロード停止を修正しました。",
+          "Redditの誤判定と「動画をGIFとして投稿」オプションを修正しました。",
+          "Bluesky動画予約をWindowsタスクスケジューラ経由に変更しました。",
+          "AI全体指示の適用、予約タイムアウト設定、送信UIの改善を行いました。"
+        ],
+        "ko": [
+          "X(Twitter) 및 Reddit 커뮤니티의 동영상 업로드 멈춤 현상을 수정했습니다.",
+          "Reddit의 잘못된 게시 완료 감지와 'GIF로 게시' 옵션을 수정했습니다.",
+          "Bluesky 동영상 예약을 Windows 작업 스케줄러로 전환했습니다.",
+          "전역 AI 지침 적용, 예약 제한 시간 설정 및 전송 UI를 개선했습니다."
+        ],
+        "ru": [
+          "Исправлены зависания загрузки видео в X (Twitter) и сообществах Reddit.",
+          "Исправлено ложное подтверждение публикации в Reddit и опция 'Видео как GIF'.",
+          "Видео-расписания Bluesky перенесены в Планировщик Windows.",
+          "Глобальная инструкция ИИ применяется везде, добавлен настраиваемый таймаут расписания."
+        ],
+        "zh-CN": [
+          "修复 X (Twitter) 和 Reddit 社区视频上传卡住的问题。",
+          "修复 Reddit 误判已发布以及“视频作为 GIF 发布”开关问题。",
+          "Bluesky 视频定时改为通过 Windows 任务计划程序执行。",
+          "全局 AI 指令全场景生效，新增可配置的定时任务超时时间。"
+        ]
+      }
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-17",
+      "highlights": {
+        "pt-BR": [
+          "Grande atualização estrutural: automação de browser independente de idioma e resistente a pop-ups/modais.",
+          "Detecção baseada em eventos de rede e estado real da página em todas as redes."
+        ],
+        "en": [
+          "Major structural update: language-independent browser automation resilient to pop-ups and modals.",
+          "Network event and real DOM state detection across all supported platforms."
+        ],
+        "es": [
+          "Gran actualización estructural: automatización independiente del idioma y resistente a modales.",
+          "Detección basada en eventos de red y estado real en todas las plataformas."
+        ],
+        "fr": [
+          "Mise à jour structurelle majeure : automatisation indépendante de la langue et résistante aux modales.",
+          "Détection basée sur les événements réseau sur toutes les plateformes."
+        ],
+        "de": [
+          "Großes Struktur-Update: sprachunabhängige Browser-Automatisierung, robust gegen Pop-ups.",
+          "Erkennung anhand von Netzwerk-Events und echtem Seitenstatus."
+        ],
+        "it": [
+          "Grande aggiornamento strutturale: automazione indipendente dalla lingua e resistente ai modali.",
+          "Rilevamento basato su eventi di rete su tutte le piattaforme."
+        ],
+        "ja": [
+          "大規模な構造アップデート：言語非依存かつポップアップに強いブラウザ自動化に対応。",
+          "全SNSでネットワークイベントと実DOM状態に基づく検知を導入しました。"
+        ],
+        "ko": [
+          "대규모 구조 업데이트: 언어에 구애받지 않고 팝업/모달에 강한 브라우저 자동화 적용.",
+          "모든 플랫폼에서 네트워크 이벤트 기반 상태 감지를 도입했습니다."
+        ],
+        "ru": [
+          "Крупное структурное обновление: независимая от языка автоматизация, устойчивая к модальным окнам.",
+          "Отслеживание сетевых событий на всех поддерживаемых платформах."
+        ],
+        "zh-CN": [
+          "重大架构更新：语言无关且抗弹窗干扰的浏览器自动化流程。",
+          "所有平台均引入基于网络事件与真实 DOM 状态的检测机制。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.13",
+      "date": "2026-12-16",
+      "highlights": {
+        "pt-BR": [
+          "Botão 'Pular' durante publicação, status 'Pulado' localizado e retry individual por rede.",
+          "Botão de cancelar para aprimoramento de texto e hashtags com IA."
+        ],
+        "en": [
+          "Added 'Skip' button during publishing, localized 'Skipped' status, and per-network retry.",
+          "Added cancel button for AI text and hashtag enhancement."
+        ],
+        "es": [
+          "Botón 'Omitir' durante publicación, estado localizado y reintento individual.",
+          "Botón para cancelar mejoras de texto y hashtags con IA."
+        ],
+        "fr": [
+          "Bouton 'Passer' pendant la publication et nouvelle tentative par réseau.",
+          "Bouton d'annulation pour l'amélioration IA du texte et des hashtags."
+        ],
+        "de": [
+          "Button 'Überspringen' beim Posten und erneuter Versuch pro Netzwerk.",
+          "Abbrechen-Button für KI-Text- und Hashtag-Verbesserungen."
+        ],
+        "it": [
+          "Pulsante 'Salta' durante la pubblicazione e nuovo tentativo per singola rete.",
+          "Pulsante per annullare miglioramenti AI di testo e hashtag."
+        ],
+        "ja": [
+          "投稿中の「スキップ」ボタンとSNS別の再試行ボタンを追加しました。",
+          "AIテキスト・ハッシュタグ改善のキャンセルボタンを追加しました。"
+        ],
+        "ko": [
+          "게시 중 '건너뛰기' 버튼 및 네트워크별 재시도 버튼을 추가했습니다.",
+          "AI 텍스트 및 해시태그 개선 취소 버튼을 추가했습니다."
+        ],
+        "ru": [
+          "Кнопка 'Пропустить' при публикации и повтор для отдельной сети.",
+          "Кнопка отмены для улучшения текста и хештегов с ИИ."
+        ],
+        "zh-CN": [
+          "发布过程中新增“跳过”按钮及单平台重试按钮。",
+          "AI 文本与标签优化新增取消按钮。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.12",
+      "date": "2026-12-15",
+      "highlights": {
+        "pt-BR": [
+          "Melhorias na fila de grupos Facebook/Reddit e correções de publicação no Bilibili e Instagram.",
+          "Toggle de tentar novamente automaticamente com visual padronizado."
+        ],
+        "en": [
+          "Improved Facebook/Reddit group queue and Bilibili/Instagram publishing fixes.",
+          "Styled auto-retry toggle matching the app theme."
+        ],
+        "es": [
+          "Mejoras en la cola de grupos de Facebook/Reddit y correcciones en Bilibili/Instagram.",
+          "Interruptor de reintento automático con diseño mejorado."
+        ],
+        "fr": [
+          "Amélioration de la file des groupes Facebook/Reddit et correctifs Bilibili/Instagram.",
+          "Bouton de nouvelle tentative automatique harmonisé."
+        ],
+        "de": [
+          "Verbesserte Facebook/Reddit-Gruppenwarteschlange und Bilibili/Instagram-Fixes.",
+          "Auto-Retry-Schalter im einheitlichen Design."
+        ],
+        "it": [
+          "Migliorata la coda gruppi Facebook/Reddit e correzioni per Bilibili/Instagram.",
+          "Toggle di nuovo tentativo automatico con stile aggiornato."
+        ],
+        "ja": [
+          "Facebook/Redditグループのキュー改善およびBilibili/Instagramの修正を行いました。",
+          "自動再試行トグルのデザインを統一しました。"
+        ],
+        "ko": [
+          "Facebook/Reddit 그룹 대기열 개선 및 Bilibili/Instagram 수정.",
+          "자동 재시도 토글 디자인을 통일했습니다."
+        ],
+        "ru": [
+          "Улучшена очередь групп Facebook/Reddit и исправления для Bilibili/Instagram.",
+          "Обновлен дизайн переключателя автоповтора."
+        ],
+        "zh-CN": [
+          "优化 Facebook/Reddit 群组队列并修复 Bilibili/Instagram 发布问题。",
+          "统一自动重试开关的视觉样式。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.11",
+      "date": "2026-12-14",
+      "highlights": {
+        "pt-BR": [
+          "Correção na seleção automática do perfil próprio ao postar na rede principal do Reddit."
+        ],
+        "en": [
+          "Fixed automatic selection of own profile when posting to the main Reddit feed."
+        ],
+        "es": [
+          "Corrección en la selección automática del perfil propio al publicar en Reddit principal."
+        ],
+        "fr": [
+          "Correction de la sélection automatique du profil personnel sur Reddit."
+        ],
+        "de": [
+          "Automatische Auswahl des eigenen Profils beim Posten auf Reddit korrigiert."
+        ],
+        "it": [
+          "Corretta la selezione automatica del proprio profilo su Reddit."
+        ],
+        "ja": [
+          "Redditメイン投稿時の自分のプロフィール自動選択を修正しました。"
+        ],
+        "ko": [
+          "Reddit 기본 게시 시 본인 프로필 자동 선택을 수정했습니다."
+        ],
+        "ru": [
+          "Исправлен автовыбор собственного профиля при публикации в Reddit."
+        ],
+        "zh-CN": [
+          "修复在 Reddit 主账号发布时自动选择个人主页的问题。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.10",
+      "date": "2026-12-14",
+      "highlights": {
+        "pt-BR": [
+          "Otimização geral de desempenho para PCs mais lentos e melhoria na detecção de conta do Reddit."
+        ],
+        "en": [
+          "General performance optimization for slower PCs and improved Reddit account detection."
+        ],
+        "es": [
+          "Optimización general de rendimiento para PCs lentos y mejor detección de cuenta en Reddit."
+        ],
+        "fr": [
+          "Optimisation générale des performances pour les PC lents et meilleure détection Reddit."
+        ],
+        "de": [
+          "Allgemeine Leistungsoptimierung für langsamere PCs und bessere Reddit-Kontoerkennung."
+        ],
+        "it": [
+          "Ottimizzazione delle prestazioni per PC più lenti e migliore rilevamento account Reddit."
+        ],
+        "ja": [
+          "低スペックPC向けのパフォーマンス最適化とRedditアカウント検出を改善しました。"
+        ],
+        "ko": [
+          "저사양 PC 성능 최적화 및 Reddit 계정 감지를 개선했습니다."
+        ],
+        "ru": [
+          "Оптимизация производительности для слабых ПК и улучшенное определение аккаунта Reddit."
+        ],
+        "zh-CN": [
+          "针对低配电脑优化整体性能并改进 Reddit 账号检测。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.9",
+      "date": "2026-12-13",
+      "highlights": {
+        "pt-BR": [
+          "Execução sequencial automática em PCs lentos, botão 'Tentar novamente' e opção de auto-retry."
+        ],
+        "en": [
+          "Automatic sequential execution on slow PCs, 'Retry' button, and saved auto-retry option."
+        ],
+        "es": [
+          "Ejecución secuencial automática en PCs lentos, botón 'Reintentar' y opción de auto-reintento."
+        ],
+        "fr": [
+          "Exécution séquentielle automatique sur PC lents, bouton 'Réessayer' et option auto-retry."
+        ],
+        "de": [
+          "Automatische sequenzielle Ausführung auf langsamen PCs, 'Erneut versuchen'-Button und Auto-Retry."
+        ],
+        "it": [
+          "Esecuzione sequenziale automatica su PC lenti, pulsante 'Riprova' e opzione auto-retry."
+        ],
+        "ja": [
+          "低速PCでの自動順次実行、「再試行」ボタン、自動再試行設定を追加しました。"
+        ],
+        "ko": [
+          "느린 PC에서 자동 순차 실행, '다시 시도' 버튼 및 자동 재시도 옵션을 추가했습니다."
+        ],
+        "ru": [
+          "Последовательное выполнение на слабых ПК, кнопка 'Повторить' и автоповтор."
+        ],
+        "zh-CN": [
+          "低配电脑自动顺序执行，新增“重试”按钮与自动重试选项。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.8",
+      "date": "2026-12-12",
+      "highlights": {
+        "pt-BR": [
+          "Maior estabilidade em conexões lentas e remoção de timeouts curtos nos fluxos de publicação."
+        ],
+        "en": [
+          "Improved stability on slow connections and removed short timeouts during publishing."
+        ],
+        "es": [
+          "Mayor estabilidad en conexiones lentas y eliminación de tiempos de espera cortos."
+        ],
+        "fr": [
+          "Stabilité accrue sur connexions lentes et suppression des délais courts."
+        ],
+        "de": [
+          "Höhere Stabilität bei langsamen Verbindungen ohne kurze Timeouts."
+        ],
+        "it": [
+          "Maggiore stabilità su connessioni lente e rimozione dei timeout brevi."
+        ],
+        "ja": [
+          "低速回線での安定性を向上させ、短いタイムアウトを廃止しました。"
+        ],
+        "ko": [
+          "느린 연결에서의 안정성을 높이고 짧은 타임아웃을 제거했습니다."
+        ],
+        "ru": [
+          "Повышена стабильность на медленных соединениях, убраны короткие таймауты."
+        ],
+        "zh-CN": [
+          "提升弱网稳定性，移除发布流程中的短超时限制。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.7",
+      "date": "2026-12-11",
+      "highlights": {
+        "pt-BR": [
+          "Reutilizar post na Agenda preserva as mesmas redes e mantém últimas redes selecionadas salvas.",
+          "Correções de preenchimento e envio no Twitter (X) e LinkedIn."
+        ],
+        "en": [
+          "Reusing posts from Agenda preserves target networks and remembers last selected networks.",
+          "Fixes for text input and publishing on Twitter (X) and LinkedIn."
+        ],
+        "es": [
+          "Reutilizar publicaciones mantiene las mismas redes y recuerda la última selección.",
+          "Correcciones de envío en Twitter (X) y LinkedIn."
+        ],
+        "fr": [
+          "Réutiliser un post conserve les mêmes réseaux et mémorise la dernière sélection.",
+          "Correctifs de publication sur Twitter (X) et LinkedIn."
+        ],
+        "de": [
+          "Wiederverwenden aus der Agenda behält dieselben Netzwerke bei.",
+          "Fixes für Texteingabe und Veröffentlichung auf Twitter (X) und LinkedIn."
+        ],
+        "it": [
+          "Riutilizzare i post mantiene le stesse reti e ricorda l'ultima selezione.",
+          "Correzioni per Twitter (X) e LinkedIn."
+        ],
+        "ja": [
+          "予定の再利用で同じSNS選択を保持し、前回の選択を記憶するようにしました。",
+          "Twitter (X) と LinkedIn の投稿処理を修正しました。"
+        ],
+        "ko": [
+          "일정 재사용 시 동일한 네트워크를 유지하고 마지막 선택을 저장합니다.",
+          "Twitter (X) 및 LinkedIn 게시 오류를 수정했습니다."
+        ],
+        "ru": [
+          "Повторное использование постов сохраняет выбранные сети.",
+          "Исправления публикации в Twitter (X) и LinkedIn."
+        ],
+        "zh-CN": [
+          "从日程复用内容时保留原平台并记住上次选择。",
+          "修复 Twitter (X) 与 LinkedIn 的发布问题。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.6",
+      "date": "2026-12-10",
+      "highlights": {
+        "pt-BR": [
+          "Correção de confirmação de post no Reddit e ajuste de resolução sem cortar imagens.",
+          "Melhoria na persistência de sessões logadas no navegador."
+        ],
+        "en": [
+          "Fixed Reddit post confirmation and resolution adjustment without cropping images.",
+          "Improved persistence of logged-in browser sessions."
+        ],
+        "es": [
+          "Corregida la confirmación de publicación en Reddit y ajuste de resolución sin recortar imágenes.",
+          "Mejorada la persistencia de sesiones en el navegador."
+        ],
+        "fr": [
+          "Correction de la confirmation Reddit et ajustement de résolution sans recadrage.",
+          "Amélioration de la persistance des sessions du navigateur."
+        ],
+        "de": [
+          "Reddit-Bestätigung und Auflösungsanpassung ohne Bildzuschnitt korrigiert.",
+          "Verbesserte Speicherung angemeldeter Browser-Sitzungen."
+        ],
+        "it": [
+          "Corretta la conferma Reddit e la regolazione risoluzione senza tagliare le immagini.",
+          "Migliorata la persistenza delle sessioni del browser."
+        ],
+        "ja": [
+          "Redditの投稿確認と画像を切り抜かない解像度調整を修正しました。",
+          "ブラウザログインセッションの保持を改善しました。"
+        ],
+        "ko": [
+          "Reddit 게시 확인 및 이미지 자르기 없는 해상도 조정을 수정했습니다.",
+          "브라우저 로그인 세션 유지를 개선했습니다."
+        ],
+        "ru": [
+          "Исправлено подтверждение постов в Reddit и изменение разрешения без обрезки.",
+          "Улучшено сохранение сессий браузера."
+        ],
+        "zh-CN": [
+          "修复 Reddit 发布确认及不裁剪图片的分辨率适配。",
+          "提升浏览器登录会话的持久化稳定性。"
+        ]
+      }
+    },
+    {
+      "version": "1.1.5",
+      "date": "2026-12-09",
+      "highlights": {
+        "pt-BR": [
+          "Correções de login e publicação em cascata nas redes sociais."
+        ],
+        "en": [
+          "Fixes for social network logins and cascading publication queue."
+        ],
+        "es": [
+          "Correcciones de inicio de sesión y publicación en cascada en redes sociales."
+        ],
+        "fr": [
+          "Correctifs de connexion et de publication en cascade sur les réseaux sociaux."
+        ],
+        "de": [
+          "Fixes für Social-Media-Logins und gestaffelte Veröffentlichungen."
+        ],
+        "it": [
+          "Correzioni per login e pubblicazione a cascata sui social network."
+        ],
+        "ja": [
+          "SNSログインと連続投稿キューの修正を行いました。"
+        ],
+        "ko": [
+          "소셜 네트워크 로그인 및 순차 게시 오류를 수정했습니다."
+        ],
+        "ru": [
+          "Исправления входа в соцсети и каскадной публикации."
+        ],
+        "zh-CN": [
+          "修复社交账号登录与多平台连续发布流程。"
+        ]
+      }
+    }
+  ]
+}

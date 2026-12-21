@@ -1,6 +1,52 @@
 {
   "versions": [
     {
+      "version": "1.3.10",
+      "date": "2026-12-21",
+      "highlights": {
+        "pt-BR": [
+          "Corrigido bug onde 2 vídeos/imagens únicos (ou cópias separadas) viravam variação um do outro ao clicar em Reutilizar na Agenda.",
+          "As relações exatas de variação de mídia agora são salvas em cada rascunho e campanha publicada."
+        ],
+        "en": [
+          "Fixed a bug where 2 unique videos/images (or standalone copies) turned into variations of each other when clicking Reuse in Schedule.",
+          "Exact media variation relationships are now persisted per draft and published campaign."
+        ],
+        "es": [
+          "Corregido el error por el cual 2 videos/imágenes únicos (o copias separadas) se convertían en variaciones al hacer clic en Reutilizar en la Agenda.",
+          "Las relaciones exactas de variación de medios ahora se guardan por borrador y campaña publicada."
+        ],
+        "fr": [
+          "Correction du bug où 2 vidéos/images uniques (ou copies séparées) devenaient des variations l'une de l'autre lors du clic sur Réutiliser dans l'Agenda.",
+          "Les relations exactes de variation des médias sont désormais enregistrées par brouillon et par campagne publiée."
+        ],
+        "de": [
+          "Fehler behoben, bei dem 2 eigenständige Videos/Bilder (oder separate Kopien) beim Klicken auf Wiederverwenden im Zeitplan zu Variationen voneinander wurden.",
+          "Exakte Medienvariations-Zuordnungen werden nun pro Entwurf und veröffentlichter Kampagne gespeichert."
+        ],
+        "it": [
+          "Risolto il bug per cui 2 video/immagini unici (o copie separate) diventavano variazioni l'uno dell'altro cliccando su Riutilizza in Agenda.",
+          "Le relazioni esatte di variazione dei media ora vengono salvate per ogni bozza e campagna pubblicata."
+        ],
+        "ja": [
+          "スケジュールで「再利用」をクリックした際、2つの独立した動画・画像（または別コピー）がバリエーション扱いになる不具合を修正しました。",
+          "メディアのバリエーション関係が下書きおよび公開済みキャンペーンごとに正確に保存されるようになりました。"
+        ],
+        "ko": [
+          "일정에서 '재사용'을 클릭할 때 2개의 개별 동영상/이미지(또는 별도 복사본)가 서로의 변형으로 묶이던 버그를 수정했습니다.",
+          "정확한 미디어 변형 관계가 이제 초안 및 게시된 캠페인별로 저장됩니다."
+        ],
+        "ru": [
+          "Исправлена ошибка, из-за которой 2 отдельных видео/изображения (или отдельные копии) превращались в вариации друг друга при нажатии «Повторить» в Расписании.",
+          "Точные связи вариаций медиа теперь сохраняются для каждого черновика и опубликованной кампании."
+        ],
+        "zh-CN": [
+          "修复了在日程中点击“复用”时，2 个独立的视频/图片（或单独副本）被误识别为彼此变体的问题。",
+          "现在会按草稿和已发布活动精确保存媒体变体关系。"
+        ]
+      }
+    },
+    {
       "version": "1.3.9",
       "date": "2026-12-21",
       "highlights": {

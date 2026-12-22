@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "1.3.11",
+      "date": "2026-12-22",
+      "highlights": {
+        "pt-BR": [
+          "Corrigido bug na edição de vídeo onde Encaixar com Glow, Espelhado ou Cor era salvo como fundo Blur quando havia overlays (texto, imagem ou rabisco).",
+          "Adicionada proteção automática contra loops de repetição e geração de código (ex.: \"###### import...\") no Adaptar Tudo com IA, com nova tentativa automática.",
+          "Adicionado botão Pular na tela de Adaptar Tudo com IA para pular a rede atual e avançar imediatamente para a próxima."
+        ],
+        "en": [
+          "Fixed a video editing bug where Fit with Glow, Mirror, or Color background fell back to Blur when overlays (text, image, or drawing) were present.",
+          "Added automatic detection and retry/stop protection against AI repetition and code-dump loops (e.g., \"###### import...\") during Adapt All with AI.",
+          "Added a Skip button in the Adapt All with AI modal to skip the current network and move immediately to the next one."
+        ],
+        "es": [
+          "Corregido el error en la edición de video donde Encajar con Glow, Espejo o Color se guardaba con fondo Blur cuando había overlays (texto, imagen o dibujo).",
+          "Se añadió protección automática contra bucles de repetición y generación de código (ej.: \"###### import...\") en Adaptar Todo con IA, con reintento automático.",
+          "Se añadió el botón Omitir en Adaptar Todo con IA para saltar la red actual y pasar inmediatamente a la siguiente."
+        ],
+        "fr": [
+          "Correction du bug de montage vidéo où Ajuster avec Glow, Miroir ou Couleur était enregistré en flou (Blur) lorsqu'il y avait des overlays (texte, image ou dessin).",
+          "Ajout d'une protection automatique contre les boucles de répétition et de génération de code (ex. : \"###### import...\") dans Tout adapter avec l'IA, avec nouvelle tentative automatique.",
+          "Ajout du bouton Ignorer dans Tout adapter avec l'IA pour passer le réseau actuel et continuer vers le suivant."
+        ],
+        "de": [
+          "Fehler bei der Videobearbeitung behoben, bei dem Einpassen mit Glow, Gespiegelt oder Farbe als Blur gespeichert wurde, wenn Overlays (Text, Bild oder Zeichnung) vorhanden waren.",
+          "Automatischer Schutz gegen KI-Wiederholungs- und Code-Schleifen (z. B. \"###### import...\") in Alles mit KI anpassen inklusive automatischem Neuversuch hinzugefügt.",
+          "Button Überspringen im Fenster Alles mit KI anpassen hinzugefügt, um das aktuelle Netzwerk sofort zu überspringen."
+        ],
+        "it": [
+          "Risolto il bug nell'editing video in cui Adatta con Glow, Specchio o Colore veniva salvato come sfondo Blur in presenza di overlay (testo, immagine o disegno).",
+          "Aggiunta protezione automatica contro loop di ripetizione e codice (es. \"###### import...\") in Adatta Tutto con IA, con nuovo tentativo automatico.",
+          "Aggiunto il pulsante Salta in Adatta Tutto con IA per saltare la rete corrente e passare subito alla successiva."
+        ],
+        "ja": [
+          "テキスト・画像・描画などのオーバーレイがある動画編集で、「フィット」のグロー・ミラー・カラー背景がブラーで保存される不具合を修正しました。",
+          "「AIで一括最適化」に繰り返しやコード生成ループ（例：\"###### import...\"）の自動検出・再試行／中断ガードを追加しました。",
+          "「AIで一括最適化」画面に、現在のネットワークをスキップして次へ進む「スキップ」ボタンを追加しました。"
+        ],
+        "ko": [
+          "텍스트/이미지/그리기 오버레이가 있는 동영상 편집 시 맞추기(Glow, 반전, 색상 배경)가 블러로 저장되던 버그를 수정했습니다.",
+          "'AI로 전체 적응'에서 반복 및 코드 생성 루프(예: \"###### import...\")를 자동 감지하여 재시도하거나 중단하는 보호 기능을 추가했습니다.",
+          "'AI로 전체 적응' 화면에 현재 네트워크를 건너뛰고 다음으로 넘어가는 '건너뛰기' 버튼을 추가했습니다."
+        ],
+        "ru": [
+          "Исправлена ошибка в редактировании видео, из-за которой «Вписать» с фоном Glow, зеркалом или цветом сохранялось как размытие (Blur) при наличии оверлеев.",
+          "Добавлена автоматическая защита от циклов повторения и генерации кода (например, «###### import...») в «Адаптировать всё с ИИ» с автоповтором.",
+          "Добавлена кнопка «Пропустить» в окне «Адаптировать всё с ИИ» для мгновенного перехода к следующей сети."
+        ],
+        "zh-CN": [
+          "修复了视频编辑中存在文字、图片或涂鸦叠加层时，“适应”模式下的发光、镜像或纯色背景被错误保存为模糊背景的问题。",
+          "在“用 AI 全部适配”中新增了重复与代码幻觉循环（如 \"###### import...\"）的自动检测、重试与中断保护。",
+          "在“用 AI 全部适配”窗口中新增“跳过”按钮，可立即跳过当前平台并继续下一个。"
+        ]
+      }
+    },
+    {
       "version": "1.3.10",
       "date": "2026-12-21",
       "highlights": {

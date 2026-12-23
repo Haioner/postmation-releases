@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "1.3.12",
+      "date": "2026-12-23",
+      "highlights": {
+        "pt-BR": [
+          "O modal de Adaptar Tudo com IA agora exibe visual verde em gradiente quando concluído sem erros.",
+          "Adaptar Tudo com IA não abre mais o popup lateral/flutuante da IA ao finalizar o resumo de textos longos.",
+          "Corrigida perda de foco da janela ao navegar no carrossel entre grupos do Facebook e comunidades do Reddit (busca de flairs agora roda em headless e scroll lateral não altera o foco da página)."
+        ],
+        "en": [
+          "The Adapt All with AI modal now displays a green gradient completion state when finished without errors.",
+          "Adapt All with AI no longer opens the AI activity popup when finishing long-text summarization.",
+          "Fixed losing window focus when navigating the carousel between Facebook groups and Reddit communities (flair lookup now runs headless and sidebar scrolling stays container-local)."
+        ],
+        "es": [
+          "El modal de Adaptar Todo con IA ahora muestra un degradado verde al finalizar sin errores.",
+          "Adaptar Todo con IA ya no abre el popup de actividad de IA al terminar de resumir textos largos.",
+          "Corregida la pérdida de foco de la ventana al navegar en el carrusel entre grupos de Facebook y comunidades de Reddit."
+        ],
+        "fr": [
+          "La fenêtre Tout adapter avec l'IA affiche désormais un dégradé vert lorsqu'elle se termine sans erreur.",
+          "Tout adapter avec l'IA n'ouvre plus le popup d'activité IA à la fin du résumé de textes longs.",
+          "Correction de la perte de focus de la fenêtre lors du passage des groupes Facebook aux communautés Reddit dans le carrousel."
+        ],
+        "de": [
+          "Das Fenster Alles mit KI anpassen zeigt bei fehlerfreiem Abschluss nun einen grünen Farbverlauf an.",
+          "Alles mit KI anpassen öffnet beim Zusammenfassen langer Texte nicht mehr das KI-Aktivitäts-Popup.",
+          "Fokusverlust des Fensters beim Wechseln im Karussell zwischen Facebook-Gruppen und Reddit-Communitys behoben."
+        ],
+        "it": [
+          "La finestra Adatta Tutto con IA ora mostra una sfumatura verde quando termina senza errori.",
+          "Adatta Tutto con IA non apre più il popup di attività IA al termine del riassunto dei testi lunghi.",
+          "Risolta la perdita di focus della finestra passando dai gruppi Facebook alle community Reddit nel carosello."
+        ],
+        "ja": [
+          "「AIで一括最適化」がエラーなく完了した際、グリーンのグラデーションで完了状態を表示するようになりました。",
+          "「AIで一括最適化」の長文要約完了時にAIアクティビティポップアップが開かなくなりました。",
+          "カルーセルでFacebookグループからRedditコミュニティへ移動した際にウィンドウのフォーカスが外れる問題を修正しました。"
+        ],
+        "ko": [
+          "'AI로 전체 적응'이 오류 없이 완료되면 초록색 그라데이션으로 완료 상태를 표시합니다.",
+          "'AI로 전체 적응'에서 긴 텍스트 요약이 끝날 때 AI 활동 팝업이 더 이상 열리지 않습니다.",
+          "캐러셀에서 Facebook 그룹과 Reddit 커뮤니티 사이를 이동할 때 창 포커스를 잃던 문제를 수정했습니다."
+        ],
+        "ru": [
+          "Окно «Адаптировать всё с ИИ» теперь отображает зелёный градиент при успешном завершении без ошибок.",
+          "«Адаптировать всё с ИИ» больше не открывает всплывающее окно активности ИИ после сокращения длинного текста.",
+          "Исправлена потеря фокуса окна при переходе в карусели между группами Facebook и сообществами Reddit."
+        ],
+        "zh-CN": [
+          "“用 AI 全部适配”无错误完成时，弹窗现在会显示绿色渐变完成反馈。",
+          "“用 AI 全部适配”在完成长文本摘要时不再弹出 AI 活动浮窗。",
+          "修复了在轮播中从 Facebook 群组切换到 Reddit 社区时窗口丢失焦点的问题。"
+        ]
+      }
+    },
+    {
       "version": "1.3.11",
       "date": "2026-12-22",
       "highlights": {

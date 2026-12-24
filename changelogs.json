@@ -1,6 +1,42 @@
 {
   "versions": [
     {
+      "version": "1.3.15",
+      "date": "2026-12-24",
+      "highlights": {
+        "pt-BR": [
+          "Correção ortográfica agora usa automaticamente o idioma configurado da rede/grupo (nos previews e no Prompt da IA) e do e-mail/contato (assunto, corpo e prompt), com dicionários multi-idioma habilitados no WebView2."
+        ],
+        "en": [
+          "Spellcheck now automatically uses each network/group's configured language (in previews and AI prompts) and each email/contact's language (subject, body, and prompt), with multi-language dictionaries enabled in WebView2."
+        ],
+        "es": [
+          "La corrección ortográfica ahora usa automáticamente el idioma configurado de cada red/grupo (en vistas previas y prompts de IA) y de cada correo/contacto, con diccionarios multilingües habilitados en WebView2."
+        ],
+        "fr": [
+          "La vérification orthographique utilise désormais automatiquement la langue configurée de chaque réseau/groupe (aperçus et prompts IA) et de chaque e-mail/contact, avec des dictionnaires multilingues activés dans WebView2."
+        ],
+        "de": [
+          "Die Rechtschreibprüfung nutzt nun automatisch die konfigurierte Sprache jedes Netzwerks/jeder Gruppe (Vorschauen und KI-Prompts) sowie jeder E-Mail/jedes Kontakts mit mehrsprachigen Wörterbüchern in WebView2."
+        ],
+        "it": [
+          "Il controllo ortografico ora usa automaticamente la lingua configurata di ogni rete/gruppo (anteprime e prompt IA) e di ogni email/contatto, con dizionari multilingua abilitati in WebView2."
+        ],
+        "ja": [
+          "スペルチェックが各ネットワーク／グループの設定言語（プレビュー・AIプロンプト）およびメール／連絡先の言語を自動適用するようになり、WebView2の多言語辞書を有効化しました。"
+        ],
+        "ko": [
+          "맞춤법 검사가 각 네트워크/그룹(미리보기 및 AI 프롬프트)과 이메일/연락처에 설정된 언어를 자동 사용하도록 개선했으며 WebView2 다국어 사전을 활성화했습니다."
+        ],
+        "ru": [
+          "Проверка орфографии теперь автоматически использует язык каждой сети/группы (в предпросмотре и промптах ИИ) и каждого письма/контакта с поддержкой многоязычных словарей WebView2."
+        ],
+        "zh-CN": [
+          "拼写检查现已自动使用各平台/群组（预览与 AI 提示词）及各邮件/联系人的设定语言，并在 WebView2 中启用了多语言词典。"
+        ]
+      }
+    },
+    {
       "version": "1.3.14",
       "date": "2026-12-24",
       "highlights": {

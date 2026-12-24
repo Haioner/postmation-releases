@@ -1,6 +1,42 @@
 {
   "versions": [
     {
+      "version": "1.3.17",
+      "date": "2026-12-24",
+      "highlights": {
+        "pt-BR": [
+          "Menu de botão direito de correção ortográfica (Ortografia, Ortografia correta, Sem sugestões, Cortar, Colar) e o marcador de tags recentes agora seguem o idioma configurado no aplicativo em todos os 10 idiomas."
+        ],
+        "en": [
+          "Right-click spellcheck menu (Spelling, Spelling correct, No suggestions, Cut, Paste) and the recent tag label are now localized in all 10 app languages."
+        ],
+        "es": [
+          "El menú contextual de ortografía (Ortografía, Ortografía correcta, Sin sugerencias, Cortar, Pegar) y la etiqueta de tags recientes ahora siguen el idioma configurado en los 10 idiomas."
+        ],
+        "fr": [
+          "Le menu contextuel d'orthographe (Orthographe, Orthographe correcte, Aucune suggestion, Couper, Coller) et le libellé des tags récents suivent désormais la langue choisie dans les 10 langues."
+        ],
+        "de": [
+          "Das Rechtsklick-Rechtschreibmenü (Rechtschreibung, Rechtschreibung korrekt, Keine Vorschläge, Ausschneiden, Einfügen) und das Label für zuletzt genutzte Tags sind jetzt in allen 10 Sprachen lokalisiert."
+        ],
+        "it": [
+          "Il menu contestuale ortografico (Ortografia, Ortografia corretta, Nessun suggerimento, Taglia, Incolla) e l'etichetta dei tag recenti seguono ora la lingua scelta in tutte le 10 lingue."
+        ],
+        "ja": [
+          "右クリックのスペルチェックメニュー（スペルチェック、スペルは正確です、候補なし、切り取り、貼り付け）と最近のタグラベルを全10言語に対応しました。"
+        ],
+        "ko": [
+          "우클릭 맞춤법 메뉴(맞춤법, 맞춤법 정확, 제안 없음, 잘라내기, 붙여넣기)와 최근 태그 라벨이 이제 10개 앱 언어 모두에 맞게 번역됩니다."
+        ],
+        "ru": [
+          "Контекстное меню проверки орфографии (Орфография, Орфография верна, Нет предложений, Вырезать, Вставить) и метка недавних тегов теперь локализованы на всех 10 языках."
+        ],
+        "zh-CN": [
+          "右键拼写检查菜单（拼写检查、拼写正确、无建议、剪切、粘贴）和最近标签标识现已完整适配全部 10 种应用语言。"
+        ]
+      }
+    },
+    {
       "version": "1.3.16",
       "date": "2026-12-24",
       "highlights": {

@@ -1,6 +1,42 @@
 {
   "versions": [
     {
+      "version": "1.3.14",
+      "date": "2026-12-24",
+      "highlights": {
+        "pt-BR": [
+          "Corrigido o menu nativo de botão direito (correção ortográfica no idioma do sistema) no WebView2 para funcionar em todos os campos de texto, previews das redes, e-mail, instruções de IA e chat da IA."
+        ],
+        "en": [
+          "Fixed the native right-click spellcheck context menu (in the system language) in WebView2 so it works across all text inputs, network previews, email editor, AI instructions, and AI chat."
+        ],
+        "es": [
+          "Corregido el menú nativo de clic derecho (corrección ortográfica en el idioma del sistema) en WebView2 para todos los campos de texto, vistas previas, correo, instrucciones de IA y chat de IA."
+        ],
+        "fr": [
+          "Correction du menu contextuel natif (correcteur orthographique dans la langue du système) dans WebView2 pour tous les champs texte, aperçus, e-mails, instructions IA et chat IA."
+        ],
+        "de": [
+          "Natives Rechtsklick-Kontextmenü (Rechtschreibprüfung in der Systemsprache) in WebView2 für alle Textfelder, Netzwerk-Vorschauen, E-Mail-Editor, KI-Anweisungen und KI-Chat behoben."
+        ],
+        "it": [
+          "Corretto il menu contestuale nativo con tasto destro (controllo ortografico nella lingua di sistema) in WebView2 per tutti i campi di testo, anteprime, email, istruzioni IA e chat IA."
+        ],
+        "ja": [
+          "WebView2の右クリック標準スペルチェックメニュー（OS言語）を修正し、すべての入力欄・プレビュー・メール・AI指示・AIチャットで機能するようにしました。"
+        ],
+        "ko": [
+          "WebView2의 기본 우클릭 맞춤법 검사 메뉴(시스템 언어)를 수정하여 모든 텍스트 입력란, 미리보기, 이메일, AI 지침 및 AI 채팅에서 작동하도록 개선했습니다."
+        ],
+        "ru": [
+          "Исправлено нативное контекстное меню проверки орфографии (на языке системы) в WebView2 для всех текстовых полей, предпросмотров, почты, инструкций ИИ и чата ИИ."
+        ],
+        "zh-CN": [
+          "修复了 WebView2 中的原生右键拼写检查菜单（系统语言），使其在所有输入框、平台预览、邮件编辑器、AI 指令和 AI 聊天中均能正常使用。"
+        ]
+      }
+    },
+    {
       "version": "1.3.13",
       "date": "2026-12-24",
       "highlights": {

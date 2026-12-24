@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "1.3.13",
+      "date": "2026-12-24",
+      "highlights": {
+        "pt-BR": [
+          "Adicionada animação radial em verde (raios de luz, aura e onda de expansão) atrás do modal de Adaptar Tudo com IA ao concluir sem erros.",
+          "Habilitada correção ortográfica nativa no clique com o botão direito em campos de texto (no idioma do sistema), mantendo o menu oculto fora de campos editáveis.",
+          "Campo de hashtags agora exibe sugestões ao digitar, priorizando suas últimas 100 tags usadas (salvas localmente e no banco) com fallback automático para sugestões da internet.",
+          "Popup/barra lateral da IA agora respeita o estado minimizado ou recolhido ao iniciar sugestões, aprimoramentos, pesquisas ou qualquer tarefa de IA."
+        ],
+        "en": [
+          "Added an optimized green radial light-rays burst and expanding glow ring behind the Adapt All with AI modal on clean completion.",
+          "Enabled native right-click spellcheck suggestions in text fields (in the system language) while keeping the context menu hidden on UI chrome.",
+          "The hashtag input now shows live autocomplete suggestions prioritizing your last 100 used tags (saved locally and in SQLite) with automatic web suggestion fallback.",
+          "The AI popup/sidebar now stays minimized or collapsed when you leave it that way across suggestions, improvements, research, and any other AI action."
+        ],
+        "es": [
+          "Se añadió una animación radial verde (rayos de luz, halo y onda expansiva) detrás del modal de Adaptar Todo con IA al finalizar sin errores.",
+          "Habilitada la corrección ortográfica nativa al hacer clic derecho en campos de texto (en el idioma del sistema).",
+          "El campo de hashtags ahora muestra sugerencias al escribir, priorizando tus últimas 100 etiquetas usadas con respaldo automático de sugerencias web.",
+          "El popup/barra lateral de IA ahora permanece minimizado o contraído si lo dejaste así al iniciar cualquier acción de IA."
+        ],
+        "fr": [
+          "Ajout d'une animation radiale verte (rayons lumineux, halo et onde) derrière la fenêtre Tout adapter avec l'IA à la fin sans erreur.",
+          "Activation du correcteur orthographique natif au clic droit dans les champs de texte (dans la langue du système).",
+          "Le champ de hashtags propose désormais des suggestions en cours de frappe, en priorisant vos 100 derniers tags utilisés avec repli web automatique.",
+          "Le popup/panneau latéral IA reste désormais réduit ou replié s'il l'était lors du lancement de toute nouvelle action IA."
+        ],
+        "de": [
+          "Optimierte grüne radiale Lichtstrahlen-Animation mit Leuchtring hinter dem Fenster Alles mit KI anpassen bei fehlerfreiem Abschluss hinzugefügt.",
+          "Native Rechtschreibprüfung per Rechtsklick in Textfeldern (in der Systemsprache) aktiviert.",
+          "Das Hashtag-Feld zeigt beim Tippen nun Vorschläge an, priorisiert die letzten 100 verwendeten Tags mit automatischem Web-Fallback.",
+          "Das KI-Popup/die Seitenleiste bleibt nun minimiert bzw. eingeklappt, wenn es so eingestellt war."
+        ],
+        "it": [
+          "Aggiunta animazione radiale verde (raggi di luce, alone e onda) dietro il modale Adatta Tutto con IA al completamento senza errori.",
+          "Abilitato il controllo ortografico nativo con tasto destro nei campi di testo (nella lingua di sistema).",
+          "Il campo hashtag ora mostra suggerimenti durante la digitazione, dando priorità agli ultimi 100 tag usati con fallback web automatico.",
+          "Il popup/barra laterale IA ora resta ridotto a icona se lasciato così durante qualsiasi nuova azione IA."
+        ],
+        "ja": [
+          "「AIで一括最適化」がエラーなく完了した際、モーダル背後にグリーンの放射状ライトアニメーションを追加しました。",
+          "テキスト入力欄で右クリックによるOS言語のネイティブスペルチェック候補を有効化しました。",
+          "ハッシュタグ入力中に直近100件の使用済みタグを優先した候補表示（Web候補フォールバック付き）を追加しました。",
+          "AIポップアップ／サイドバーを最小化・折りたたみした状態では、他のAI機能実行時もその状態を維持するようになりました。"
+        ],
+        "ko": [
+          "'AI로 전체 적응'이 오류 없이 완료될 때 모달 뒤에 초록색 방사형 빛 애니메이션을 추가했습니다.",
+          "텍스트 입력란에서 우클릭 시 시스템 언어 기반 기본 맞춤법 검사 제안을 활성화했습니다.",
+          "해시태그 입력 시 최근 사용한 100개 태그를 우선으로 자동완성 제안을 표시하며, 부족할 경우 웹 제안을 자동으로 불러옵니다.",
+          "AI 팝업/사이드바를 최소화하거나 접어둔 경우 다른 AI 작업을 실행해도 최소화 상태를 유지합니다."
+        ],
+        "ru": [
+          "Добавлена оптимизированная зелёная радиальная анимация (лучи света и расширяющееся кольцо) позади окна «Адаптировать всё с ИИ» при успешном завершении.",
+          "Включена нативная проверка орфографии по правому клику в текстовых полях (на языке системы).",
+          "Поле хэштегов теперь показывает подсказки при вводе, отдавая приоритет последним 100 использованным тегам с автоматическим поиском в сети.",
+          "Всплывающее окно/боковая панель ИИ теперь остаётся свёрнутой при запуске любых новых задач ИИ."
+        ],
+        "zh-CN": [
+          "“用 AI 全部适配”无错误完成时，弹窗后方新增绿色放射光线与扩散光环动画。",
+          "在文本输入框中启用系统语言原生右键拼写检查建议。",
+          "标签输入框现在支持实时联想建议，优先展示最近使用的 100 个标签，并自动回退到网络建议。",
+          "如果用户将 AI 浮窗/侧边栏保持最小化或收起，在执行任何新 AI 操作时也会维持该状态。"
+        ]
+      }
+    },
+    {
       "version": "1.3.12",
       "date": "2026-12-23",
       "highlights": {
